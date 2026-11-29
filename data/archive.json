@@ -2,8 +2,8 @@
   "entries": [
     {
       "data_url": "data/weekly/2026-W48.json",
-      "excluded_record_count": 1513,
-      "generated_at": "2026-11-28T14:19:19+00:00",
+      "excluded_record_count": 1751,
+      "generated_at": "2026-11-29T14:20:49+00:00",
       "harvest_status": "COMPLETE",
       "metadata_conflict_count": 0,
       "mode": "weekly",
@@ -12,15 +12,15 @@
       "record_count": 19,
       "report_url": null,
       "retraction_flag_count": 0,
-      "retrieved_record_count": 1822,
-      "review_record_count": 268,
+      "retrieved_record_count": 2114,
+      "review_record_count": 318,
       "screening_status": "SCREENED",
       "source_error_count": 0
     },
     {
       "data_url": "data/monthly/2026-11.json",
-      "excluded_record_count": 6885,
-      "generated_at": "2026-11-28T14:19:19+00:00",
+      "excluded_record_count": 7123,
+      "generated_at": "2026-11-29T14:20:49+00:00",
       "harvest_status": "PARTIAL",
       "metadata_conflict_count": 0,
       "mode": "monthly",
@@ -29,10 +29,44 @@
       "record_count": 71,
       "report_url": null,
       "retraction_flag_count": 0,
-      "retrieved_record_count": 8232,
-      "review_record_count": 1150,
+      "retrieved_record_count": 8524,
+      "review_record_count": 1200,
       "screening_status": "SCREENED",
       "source_error_count": 26
+    },
+    {
+      "data_url": "data/daily-runs/2026-11-29-run46272157727-a1.json",
+      "excluded_record_count": 238,
+      "generated_at": "2026-11-29T14:20:49+00:00",
+      "harvest_status": "COMPLETE",
+      "metadata_conflict_count": 0,
+      "mode": "daily-runs",
+      "new_record_count": 0,
+      "period": "2026-11-29-run46272157727-a1",
+      "record_count": 4,
+      "report_url": null,
+      "retraction_flag_count": 0,
+      "retrieved_record_count": 292,
+      "review_record_count": 50,
+      "screening_status": "SCREENED",
+      "source_error_count": 0
+    },
+    {
+      "data_url": "data/daily/2026-11-29.json",
+      "excluded_record_count": 238,
+      "generated_at": "2026-11-29T14:20:49+00:00",
+      "harvest_status": "COMPLETE",
+      "metadata_conflict_count": 0,
+      "mode": "daily",
+      "new_record_count": 0,
+      "period": "2026-11-29",
+      "record_count": 4,
+      "report_url": null,
+      "retraction_flag_count": 0,
+      "retrieved_record_count": 292,
+      "review_record_count": 50,
+      "screening_status": "SCREENED",
+      "source_error_count": 0
     },
     {
       "data_url": "data/daily-runs/2026-11-28-run46153779034-a1.json",
@@ -2279,7 +2313,7 @@
       "source_error_count": 0
     }
   ],
-  "generated_at": "2026-11-28T14:19:19+00:00",
+  "generated_at": "2026-11-29T14:20:49+00:00",
   "project": "UPF26",
   "schema_version": 4
 }

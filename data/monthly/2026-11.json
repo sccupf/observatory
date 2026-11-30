@@ -1,9 +1,9 @@
 {
   "aggregation": "deduplicated latest-per-day snapshots from ONE relevance gate version; incompatible gate revisions excluded from roll-up but retained for historical audit; immutable run revisions preserved separately",
   "coverage_note": "26 source error(s) recorded.",
-  "excluded_record_count": 7123,
-  "expected_calendar_days": 29,
-  "generated_at": "2026-11-29T14:20:49+00:00",
+  "excluded_record_count": 7341,
+  "expected_calendar_days": 30,
+  "generated_at": "2026-11-30T17:02:20+00:00",
   "guardrails": {
     "classification": "Automated evidence monitoring does not create a final NOVA classification or health judgement.",
     "confidence": "No collapsed overall confidence score is generated.",
@@ -11,17 +11,17 @@
     "screening": "Public snapshots include only INCLUDED records. REVIEW candidates remain private for human corroboration and EXCLUDED candidates remain archived privately for audit."
   },
   "harvest_status": "PARTIAL",
-  "included_record_count": 71,
+  "included_record_count": 75,
   "metadata_conflict_count": 0,
   "missing_daily_snapshot_count": 0,
   "missing_daily_snapshot_dates": [],
   "mode": "monthly",
-  "new_record_count": 5,
+  "new_record_count": 9,
   "omitted_gate_versions": [],
   "omitted_incompatible_gate_days": 0,
   "period_source_since": "2026-10-29",
   "project": "UPF26",
-  "record_count": 71,
+  "record_count": 75,
   "records": [
     {
       "doi": "10.1016/j.clnu.2026.106813",
@@ -2022,36 +2022,163 @@
         "policy"
       ],
       "url": "https://pubmed.ncbi.nlm.nih.gov/43098846/"
+    },
+    {
+      "doi": "10.3389/fnut.2026.1931145",
+      "index_source_count": 1,
+      "is_new": true,
+      "is_retracted": false,
+      "journal": "Frontiers in Nutrition",
+      "metadata_status": "single_index",
+      "published_date": "2026-11-30",
+      "query_ids": [
+        "formulation_signals",
+        "longitudinal_records",
+        "neurological_outcomes",
+        "upf_core"
+      ],
+      "record_id": "55bf1fe39d405d2dcca97646",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "crossref"
+      ],
+      "title": "Ultra-processed food exposure is associated with taxonomy-inferred SCFA-related gut microbial patterns: an exploratory multi-dataset analysis",
+      "triage_tags": [
+        "biomarkers",
+        "classification",
+        "exposure",
+        "health_outcomes",
+        "linked_records",
+        "mechanisms",
+        "methodology",
+        "nutrition"
+      ],
+      "url": "https://doi.org/10.3389/fnut.2026.1931145"
+    },
+    {
+      "doi": "10.53478/tuba.978-625-5055-07-1.ch07",
+      "index_source_count": 2,
+      "is_new": true,
+      "is_retracted": false,
+      "journal": "",
+      "metadata_status": "multi_index",
+      "published_date": "2026-11-30",
+      "query_ids": [
+        "longitudinal_records",
+        "upf_core"
+      ],
+      "record_id": "6cb269a2f60c630d751d52c7",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "crossref",
+        "openalex"
+      ],
+      "title": "The Hidden Danger in Ultra-Processed Foods: An Evaluation from the Perspective of Halal Nutrition and Health",
+      "triage_tags": [
+        "additives",
+        "classification",
+        "exposure",
+        "health_outcomes",
+        "intervention",
+        "mechanisms",
+        "nutrition"
+      ],
+      "url": "https://doi.org/10.53478/tuba.978-625-5055-07-1.ch07"
+    },
+    {
+      "doi": "10.21203/rs.3.rs-11617034/v1",
+      "index_source_count": 1,
+      "is_new": true,
+      "is_retracted": false,
+      "journal": "",
+      "metadata_status": "single_index",
+      "published_date": "2026-11-30",
+      "query_ids": [
+        "biomarkers_omics",
+        "formulation_signals",
+        "intervention_trials",
+        "longitudinal_records",
+        "neurological_outcomes",
+        "nova_food_classification",
+        "nutrition_exposure",
+        "policy_guidance",
+        "processing_methods",
+        "upf_core"
+      ],
+      "record_id": "0b085783b96bd69fdb977b16",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "crossref"
+      ],
+      "title": "Macronutrient Composition of Ultra-Processed Foods Is Stable Across US Food Database Versions: An Equivalence Analysis with Artefact Screening",
+      "triage_tags": [
+        "classification",
+        "formulation",
+        "linked_records",
+        "nutrition"
+      ],
+      "url": "https://doi.org/10.21203/rs.3.rs-11617034/v1"
+    },
+    {
+      "doi": "10.67317/ijmsrt26nov089",
+      "index_source_count": 1,
+      "is_new": true,
+      "is_retracted": false,
+      "journal": "International Journal of Modern Science and Research Technology",
+      "metadata_status": "single_index",
+      "published_date": "2026-11-29",
+      "query_ids": [
+        "upf_core"
+      ],
+      "record_id": "ef0df690b60195c266129486",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "openalex"
+      ],
+      "title": "Urbanization, Ultra-Processed Diets, and Early Childhood Caries in Low- and Middle-Income Countries: A Narrative Synthesis of Dietary Shifts, Traditional Oral Hygiene Practices, and Dental Mi",
+      "triage_tags": [
+        "classification",
+        "exposure"
+      ],
+      "url": "https://doi.org/10.67317/ijmsrt26nov089"
     }
   ],
   "relevance_gate_version": "1.2.0",
   "report_available": false,
   "retraction_flag_count": 0,
-  "retrieved_record_count": 8524,
-  "review_record_count": 1200,
-  "rollup_days": 29,
+  "retrieved_record_count": 8799,
+  "review_record_count": 1253,
+  "rollup_days": 30,
   "schema_version": 3,
   "source_commit": "80b657d3c9f67ad1f47fe3fd0337c12527919d95",
   "source_counts": {
-    "crossref": 2,
+    "crossref": 5,
     "europe_pmc": 18,
-    "openalex": 41,
+    "openalex": 43,
     "pubmed": 32
   },
   "source_error_count": 26,
   "theme_counts": {
-    "additives": 3,
-    "biomarkers": 3,
-    "classification": 71,
-    "exposure": 41,
-    "formulation": 4,
-    "health_outcomes": 24,
-    "intervention": 7,
-    "linked_records": 8,
-    "mechanisms": 9,
-    "methodology": 8,
+    "additives": 4,
+    "biomarkers": 4,
+    "classification": 75,
+    "exposure": 44,
+    "formulation": 5,
+    "health_outcomes": 26,
+    "intervention": 8,
+    "linked_records": 10,
+    "mechanisms": 11,
+    "methodology": 9,
     "neurology": 2,
-    "nutrition": 28,
+    "nutrition": 31,
     "policy": 7
   }
 }

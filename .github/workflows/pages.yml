@@ -10,47 +10,90 @@ on:
 
 permissions:
   contents: read
-  actions: read
-  pages: write
-  id-token: write
 
 concurrency:
   group: pages
   cancel-in-progress: false
 
 jobs:
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  build:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      pages: read
+    outputs:
+      artifact_name: ${{ steps.artifact.outputs.name }}
+      artifact_id: ${{ steps.upload.outputs.artifact_id }}
     steps:
       - name: Checkout public observatory
         uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - name: Configure Pages
         uses: actions/configure-pages@v5
-      - name: Upload public site
-        uses: actions/upload-pages-artifact@v4
-        with:
-          path: .
-          name: github-pages
-          retention-days: 1
-      - name: Verify Pages artifact registration
-        env:
-          GH_TOKEN: ${{ github.token }}
+      - name: Select attempt-specific artifact name
+        id: artifact
+        shell: bash
+        run: echo "name=github-pages-${GITHUB_RUN_ATTEMPT}" >> "$GITHUB_OUTPUT"
+      - name: Check public snapshot entry points
         shell: bash
         run: |
           set -euo pipefail
+          for path in index.html academic.html evidence.html business.html disclosure.html archive.html publication.json data/latest/daily.json data/latest/weekly.json data/latest/monthly.json; do
+            test -s "$path" || { echo "Missing or empty public snapshot: $path" >&2; exit 1; }
+          done
+      - name: Upload public site
+        id: upload
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: .
+          name: ${{ steps.artifact.outputs.name }}
+          retention-days: 3
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      actions: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Verify Pages artifact registration
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARTIFACT_NAME: ${{ needs.build.outputs.artifact_name }}
+          ARTIFACT_ID: ${{ needs.build.outputs.artifact_id }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ -n "$ARTIFACT_NAME" && -n "$ARTIFACT_ID" ]]
+          # Allow the separate artifact-listing backends to converge (deploy-pages #451).
+          sleep 15
           for attempt in $(seq 1 12); do
-            if count=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?name=github-pages" --jq '[.artifacts[] | select(.expired == false and .name == "github-pages")] | length'); then
-              if [[ "$count" == 1 ]]; then exit 0; fi
-              if [[ "$count" -gt 1 ]]; then echo 'Multiple Pages artifacts; refusing ambiguous deployment' >&2; exit 1; fi
+            if result=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?name=$ARTIFACT_NAME" --jq '[.artifacts[] | select(.expired == false)]'); then
+              count=$(jq 'length' <<< "$result")
+              if [[ "$count" -gt 1 ]]; then
+                echo "Multiple artifacts for $ARTIFACT_NAME; refusing ambiguous deployment" >&2
+                exit 1
+              fi
+              if [[ "$count" == 1 ]]; then
+                actual=$(jq -r '.[0].id' <<< "$result")
+                [[ "$actual" == "$ARTIFACT_ID" ]] || { echo "Artifact ID mismatch" >&2; exit 1; }
+                echo "Verified $ARTIFACT_NAME ($ARTIFACT_ID) in run $GITHUB_RUN_ID"
+                exit 0
+              fi
             fi
             sleep 10
           done
-          echo 'Pages artifact was not registered within the bounded wait' >&2
+          echo "Pages artifact was not registered within the bounded wait" >&2
           exit 1
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ needs.build.outputs.artifact_name }}

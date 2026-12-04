@@ -1,9 +1,9 @@
 {
   "aggregation": "deduplicated latest-per-day snapshots from ONE relevance gate version; incompatible gate revisions excluded from roll-up but retained for historical audit; immutable run revisions preserved separately",
   "coverage_note": "1 calendar day(s) have no daily snapshot.",
-  "excluded_record_count": 420,
-  "expected_calendar_days": 3,
-  "generated_at": "2026-12-03T05:11:08+00:00",
+  "excluded_record_count": 665,
+  "expected_calendar_days": 4,
+  "generated_at": "2026-12-04T06:02:40+00:00",
   "guardrails": {
     "classification": "Automated evidence monitoring does not create a final NOVA classification or health judgement.",
     "confidence": "No collapsed overall confidence score is generated.",
@@ -11,19 +11,19 @@
     "screening": "Public snapshots include only INCLUDED records. REVIEW candidates remain private for human corroboration and EXCLUDED candidates remain archived privately for audit."
   },
   "harvest_status": "PARTIAL",
-  "included_record_count": 23,
+  "included_record_count": 27,
   "metadata_conflict_count": 0,
   "missing_daily_snapshot_count": 1,
   "missing_daily_snapshot_dates": [
     "2026-12-02"
   ],
   "mode": "monthly",
-  "new_record_count": 5,
+  "new_record_count": 6,
   "omitted_gate_versions": [],
   "omitted_incompatible_gate_days": 0,
   "period_source_since": "2026-11-28",
   "project": "UPF26",
-  "record_count": 23,
+  "record_count": 27,
   "records": [
     {
       "doi": "10.1073/pnas.2640180123",
@@ -501,7 +501,7 @@
     {
       "doi": "10.5864/d2026-021",
       "index_source_count": 1,
-      "is_new": true,
+      "is_new": false,
       "is_retracted": false,
       "journal": "Environmental Health Review",
       "metadata_status": "single_index",
@@ -525,13 +525,17 @@
     {
       "doi": "10.3390/nu18234048",
       "index_source_count": 1,
-      "is_new": true,
+      "is_new": false,
       "is_retracted": false,
       "journal": "Nutrients",
       "metadata_status": "single_index",
       "published_date": "2026-12-01",
       "query_ids": [
+        "formulation_signals",
+        "intervention_trials",
         "nova_food_classification",
+        "nutrition_exposure",
+        "policy_guidance",
         "upf_core"
       ],
       "record_id": "e2e481eb5e57a75fb69cc9bd",
@@ -553,7 +557,7 @@
     {
       "doi": "10.20944/preprints202612.0112.v1",
       "index_source_count": 1,
-      "is_new": true,
+      "is_new": false,
       "is_retracted": false,
       "journal": "",
       "metadata_status": "single_index",
@@ -656,30 +660,141 @@
         "nutrition"
       ],
       "url": "https://doi.org/10.3390/nu18234041"
+    },
+    {
+      "doi": "",
+      "index_source_count": 1,
+      "is_new": true,
+      "is_retracted": false,
+      "journal": "Frontiers in nutrition",
+      "metadata_status": "single_index",
+      "published_date": "2026-12-03",
+      "query_ids": [
+        "nova_food_classification",
+        "nutrition_exposure",
+        "upf_core"
+      ],
+      "record_id": "d9ee4a417c2615cd4e6e1602",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "europe_pmc"
+      ],
+      "title": "Sleep duration and ultra-processed food consumption among children with obesity in Primary Health Care",
+      "triage_tags": [
+        "classification",
+        "exposure",
+        "health_outcomes",
+        "nutrition"
+      ],
+      "url": "https://europepmc.org/article/MED/PMC13823686"
+    },
+    {
+      "doi": "",
+      "index_source_count": 1,
+      "is_new": true,
+      "is_retracted": false,
+      "journal": "Frontiers in nutrition",
+      "metadata_status": "single_index",
+      "published_date": "2026-12-03",
+      "query_ids": [
+        "nutrition_exposure",
+        "upf_core"
+      ],
+      "record_id": "7ffa3ea86d0e7c83f6dc2950",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "europe_pmc"
+      ],
+      "title": "Eating habits and attitude toward the consumption of ultra-processed foods as determinants of gastrointestinal function in university students",
+      "triage_tags": [
+        "classification",
+        "exposure",
+        "nutrition"
+      ],
+      "url": "https://europepmc.org/article/MED/PMC13823558"
+    },
+    {
+      "doi": "10.1038/s41366-026-02280-3",
+      "index_source_count": 3,
+      "is_new": true,
+      "is_retracted": false,
+      "journal": "International journal of obesity (2005)",
+      "metadata_status": "multi_index",
+      "published_date": "2026-12-02",
+      "query_ids": [
+        "intervention_trials",
+        "neurological_outcomes",
+        "nutrition_exposure",
+        "upf_core"
+      ],
+      "record_id": "b319c2a8f5925b0a372d906a",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "europe_pmc",
+        "openalex",
+        "pubmed"
+      ],
+      "title": "Individual and family factors as predictors of changes in ultra-processed food consumption among parent-child dyads participating in two family-based behavioral treatments.",
+      "triage_tags": [
+        "classification",
+        "exposure",
+        "health_outcomes",
+        "intervention",
+        "neurology"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126968/"
+    },
+    {
+      "doi": "10.4060/cd8307en-fig06",
+      "index_source_count": 1,
+      "is_new": true,
+      "is_retracted": false,
+      "journal": "",
+      "metadata_status": "single_index",
+      "published_date": "2026-12-02",
+      "query_ids": [
+        "upf_core"
+      ],
+      "record_id": "ca701f1c3558a8fd1be5a0ed",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "openalex"
+      ],
+      "title": "Figure 6. Sales of ultra‑processed foods by selected country income groups, 2006–2024",
+      "triage_tags": [],
+      "url": "https://doi.org/10.4060/cd8307en-fig06"
     }
   ],
   "relevance_gate_version": "1.2.0",
   "report_available": false,
   "retraction_flag_count": 0,
-  "retrieved_record_count": 562,
-  "review_record_count": 103,
-  "rollup_days": 2,
+  "retrieved_record_count": 880,
+  "review_record_count": 157,
+  "rollup_days": 3,
   "schema_version": 3,
   "source_commit": "c85cdf6fa38c8be532f27bbfcd5ab455fd5c331a",
   "source_counts": {
-    "europe_pmc": 4,
-    "openalex": 11,
-    "pubmed": 12
+    "europe_pmc": 7,
+    "openalex": 13,
+    "pubmed": 13
   },
   "source_error_count": 0,
   "theme_counts": {
-    "classification": 23,
-    "exposure": 15,
-    "health_outcomes": 7,
-    "intervention": 1,
+    "classification": 26,
+    "exposure": 18,
+    "health_outcomes": 9,
+    "intervention": 2,
     "linked_records": 4,
     "methodology": 2,
-    "neurology": 1,
-    "nutrition": 12
+    "neurology": 2,
+    "nutrition": 14
   }
 }

@@ -1,9 +1,9 @@
 {
   "aggregation": "deduplicated latest-per-day snapshots from ONE relevance gate version; incompatible gate revisions excluded from roll-up but retained for historical audit; immutable run revisions preserved separately",
   "coverage_note": "1 calendar day(s) have no daily snapshot.",
-  "excluded_record_count": 665,
-  "expected_calendar_days": 4,
-  "generated_at": "2026-12-04T06:02:40+00:00",
+  "excluded_record_count": 934,
+  "expected_calendar_days": 5,
+  "generated_at": "2026-12-05T14:29:53+00:00",
   "guardrails": {
     "classification": "Automated evidence monitoring does not create a final NOVA classification or health judgement.",
     "confidence": "No collapsed overall confidence score is generated.",
@@ -11,19 +11,19 @@
     "screening": "Public snapshots include only INCLUDED records. REVIEW candidates remain private for human corroboration and EXCLUDED candidates remain archived privately for audit."
   },
   "harvest_status": "PARTIAL",
-  "included_record_count": 27,
+  "included_record_count": 29,
   "metadata_conflict_count": 0,
   "missing_daily_snapshot_count": 1,
   "missing_daily_snapshot_dates": [
     "2026-12-02"
   ],
   "mode": "monthly",
-  "new_record_count": 6,
+  "new_record_count": 4,
   "omitted_gate_versions": [],
   "omitted_incompatible_gate_days": 0,
   "period_source_since": "2026-11-28",
   "project": "UPF26",
-  "record_count": 27,
+  "record_count": 29,
   "records": [
     {
       "doi": "10.1073/pnas.2640180123",
@@ -664,7 +664,7 @@
     {
       "doi": "",
       "index_source_count": 1,
-      "is_new": true,
+      "is_new": false,
       "is_retracted": false,
       "journal": "Frontiers in nutrition",
       "metadata_status": "single_index",
@@ -693,7 +693,7 @@
     {
       "doi": "",
       "index_source_count": 1,
-      "is_new": true,
+      "is_new": false,
       "is_retracted": false,
       "journal": "Frontiers in nutrition",
       "metadata_status": "single_index",
@@ -720,7 +720,7 @@
     {
       "doi": "10.1038/s41366-026-02280-3",
       "index_source_count": 3,
-      "is_new": true,
+      "is_new": false,
       "is_retracted": false,
       "journal": "International journal of obesity (2005)",
       "metadata_status": "multi_index",
@@ -728,6 +728,7 @@
       "query_ids": [
         "intervention_trials",
         "neurological_outcomes",
+        "nova_food_classification",
         "nutrition_exposure",
         "upf_core"
       ],
@@ -746,6 +747,7 @@
         "exposure",
         "health_outcomes",
         "intervention",
+        "methodology",
         "neurology"
       ],
       "url": "https://pubmed.ncbi.nlm.nih.gov/43126968/"
@@ -753,7 +755,7 @@
     {
       "doi": "10.4060/cd8307en-fig06",
       "index_source_count": 1,
-      "is_new": true,
+      "is_new": false,
       "is_retracted": false,
       "journal": "",
       "metadata_status": "single_index",
@@ -771,29 +773,80 @@
       "title": "Figure 6. Sales of ultra‑processed foods by selected country income groups, 2006–2024",
       "triage_tags": [],
       "url": "https://doi.org/10.4060/cd8307en-fig06"
+    },
+    {
+      "doi": "10.1126/science.zf3h0k0",
+      "index_source_count": 1,
+      "is_new": true,
+      "is_retracted": false,
+      "journal": "AAAS Articles DO Group",
+      "metadata_status": "single_index",
+      "published_date": "2026-12-03",
+      "query_ids": [
+        "upf_core"
+      ],
+      "record_id": "6694357af656e56f68b7f835",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "openalex"
+      ],
+      "title": "Researchers baffled by U.S. rollout of ultraprocessed food definition",
+      "triage_tags": [
+        "classification"
+      ],
+      "url": "https://doi.org/10.1126/science.zf3h0k0"
+    },
+    {
+      "doi": "10.56238/isevjhv5n4-004",
+      "index_source_count": 1,
+      "is_new": true,
+      "is_retracted": false,
+      "journal": "International Seven Journal of Health Research",
+      "metadata_status": "single_index",
+      "published_date": "2026-12-02",
+      "query_ids": [
+        "nova_food_classification",
+        "nutrition_exposure"
+      ],
+      "record_id": "aaef3d06d242f5896e340235",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "openalex"
+      ],
+      "title": "ULTRA-PROCESSED FOOD CONSUMPTION AND METABOLIC DYSFUNCTION-ASSOCIATED STEATOTIC LIVER DISEASE: A SYSTEMATIC REVIEW AND DOSE–RESPONSE META-ANALYSIS",
+      "triage_tags": [
+        "classification",
+        "exposure",
+        "health_outcomes"
+      ],
+      "url": "https://doi.org/10.56238/isevjhv5n4-004"
     }
   ],
   "relevance_gate_version": "1.2.0",
   "report_available": false,
   "retraction_flag_count": 0,
-  "retrieved_record_count": 880,
-  "review_record_count": 157,
-  "rollup_days": 3,
+  "retrieved_record_count": 1198,
+  "review_record_count": 200,
+  "rollup_days": 4,
   "schema_version": 3,
   "source_commit": "c85cdf6fa38c8be532f27bbfcd5ab455fd5c331a",
   "source_counts": {
     "europe_pmc": 7,
-    "openalex": 13,
+    "openalex": 15,
     "pubmed": 13
   },
   "source_error_count": 0,
   "theme_counts": {
-    "classification": 26,
-    "exposure": 18,
-    "health_outcomes": 9,
+    "classification": 28,
+    "exposure": 19,
+    "health_outcomes": 10,
     "intervention": 2,
     "linked_records": 4,
-    "methodology": 2,
+    "methodology": 3,
     "neurology": 2,
     "nutrition": 14
   }

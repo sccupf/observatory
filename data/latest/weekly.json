@@ -1,9 +1,9 @@
 {
   "aggregation": "deduplicated latest-per-day snapshots from ONE relevance gate version; incompatible gate revisions excluded from roll-up but retained for historical audit; immutable run revisions preserved separately",
-  "coverage_note": "1 calendar day(s) have no daily snapshot.",
-  "excluded_record_count": 1152,
-  "expected_calendar_days": 6,
-  "generated_at": "2026-12-05T14:29:53+00:00",
+  "coverage_note": "1 calendar day(s) have no daily snapshot. 2 source error(s) recorded.",
+  "excluded_record_count": 1403,
+  "expected_calendar_days": 7,
+  "generated_at": "2026-12-06T14:30:43+00:00",
   "guardrails": {
     "classification": "Automated evidence monitoring does not create a final NOVA classification or health judgement.",
     "confidence": "No collapsed overall confidence score is generated.",
@@ -11,7 +11,7 @@
     "screening": "Public snapshots include only INCLUDED records. REVIEW candidates remain private for human corroboration and EXCLUDED candidates remain archived privately for audit."
   },
   "harvest_status": "PARTIAL",
-  "included_record_count": 29,
+  "included_record_count": 30,
   "metadata_conflict_count": 0,
   "missing_daily_snapshot_count": 1,
   "missing_daily_snapshot_dates": [
@@ -23,7 +23,7 @@
   "omitted_incompatible_gate_days": 0,
   "period_source_since": "2026-11-27",
   "project": "UPF26",
-  "record_count": 29,
+  "record_count": 30,
   "records": [
     {
       "doi": "10.3389/fnut.2026.1931145",
@@ -670,9 +670,7 @@
       "metadata_status": "single_index",
       "published_date": "2026-12-03",
       "query_ids": [
-        "nova_food_classification",
-        "nutrition_exposure",
-        "upf_core"
+        "nutrition_exposure"
       ],
       "record_id": "d9ee4a417c2615cd4e6e1602",
       "relevance_gate_version": "1.2.0",
@@ -699,8 +697,7 @@
       "metadata_status": "single_index",
       "published_date": "2026-12-03",
       "query_ids": [
-        "nutrition_exposure",
-        "upf_core"
+        "nutrition_exposure"
       ],
       "record_id": "7ffa3ea86d0e7c83f6dc2950",
       "relevance_gate_version": "1.2.0",
@@ -777,7 +774,7 @@
     {
       "doi": "10.1126/science.zf3h0k0",
       "index_source_count": 1,
-      "is_new": true,
+      "is_new": false,
       "is_retracted": false,
       "journal": "AAAS Articles DO Group",
       "metadata_status": "single_index",
@@ -824,24 +821,55 @@
         "health_outcomes"
       ],
       "url": "https://doi.org/10.56238/isevjhv5n4-004"
+    },
+    {
+      "doi": "10.1016/j.jped.2026.101659",
+      "index_source_count": 1,
+      "is_new": true,
+      "is_retracted": false,
+      "journal": "Jornal de pediatria",
+      "metadata_status": "single_index",
+      "published_date": "2026-12-05",
+      "query_ids": [
+        "biomarkers_omics",
+        "intervention_trials",
+        "longitudinal_records",
+        "nova_food_classification",
+        "nutrition_exposure",
+        "policy_guidance",
+        "processing_methods",
+        "upf_core"
+      ],
+      "record_id": "3e9fcc5e490091e7b691a1b3",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "pubmed"
+      ],
+      "title": "Obesogenic environments in early life: ultra-processed foods, behavioral programming and health trajectories.",
+      "triage_tags": [
+        "classification"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143111/"
     }
   ],
   "relevance_gate_version": "1.2.0",
   "report_available": false,
   "retraction_flag_count": 0,
-  "retrieved_record_count": 1473,
-  "review_record_count": 253,
-  "rollup_days": 5,
+  "retrieved_record_count": 1737,
+  "review_record_count": 262,
+  "rollup_days": 6,
   "schema_version": 3,
   "source_commit": "c85cdf6fa38c8be532f27bbfcd5ab455fd5c331a",
   "source_counts": {
     "europe_pmc": 7,
     "openalex": 15,
-    "pubmed": 13
+    "pubmed": 14
   },
-  "source_error_count": 0,
+  "source_error_count": 2,
   "theme_counts": {
-    "classification": 28,
+    "classification": 29,
     "exposure": 19,
     "health_outcomes": 10,
     "intervention": 2,

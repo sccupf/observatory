@@ -2,37 +2,71 @@
   "entries": [
     {
       "data_url": "data/weekly/2026-W49.json",
-      "excluded_record_count": 1152,
-      "generated_at": "2026-12-05T14:29:53+00:00",
+      "excluded_record_count": 1403,
+      "generated_at": "2026-12-06T14:30:43+00:00",
       "harvest_status": "PARTIAL",
       "metadata_conflict_count": 0,
       "mode": "weekly",
       "new_record_count": 4,
       "period": "2026-W49",
-      "record_count": 29,
+      "record_count": 30,
       "report_url": null,
       "retraction_flag_count": 0,
-      "retrieved_record_count": 1473,
-      "review_record_count": 253,
+      "retrieved_record_count": 1737,
+      "review_record_count": 262,
       "screening_status": "SCREENED",
-      "source_error_count": 0
+      "source_error_count": 2
     },
     {
       "data_url": "data/monthly/2026-12.json",
-      "excluded_record_count": 934,
-      "generated_at": "2026-12-05T14:29:53+00:00",
+      "excluded_record_count": 1185,
+      "generated_at": "2026-12-06T14:30:43+00:00",
       "harvest_status": "PARTIAL",
       "metadata_conflict_count": 0,
       "mode": "monthly",
       "new_record_count": 4,
       "period": "2026-12",
-      "record_count": 29,
+      "record_count": 30,
       "report_url": null,
       "retraction_flag_count": 0,
-      "retrieved_record_count": 1198,
-      "review_record_count": 200,
+      "retrieved_record_count": 1462,
+      "review_record_count": 209,
       "screening_status": "SCREENED",
-      "source_error_count": 0
+      "source_error_count": 2
+    },
+    {
+      "data_url": "data/daily-runs/2026-12-06-run47661010383-a1.json",
+      "excluded_record_count": 251,
+      "generated_at": "2026-12-06T14:30:43+00:00",
+      "harvest_status": "PARTIAL",
+      "metadata_conflict_count": 0,
+      "mode": "daily-runs",
+      "new_record_count": 1,
+      "period": "2026-12-06-run47661010383-a1",
+      "record_count": 4,
+      "report_url": null,
+      "retraction_flag_count": 0,
+      "retrieved_record_count": 264,
+      "review_record_count": 9,
+      "screening_status": "SCREENED",
+      "source_error_count": 2
+    },
+    {
+      "data_url": "data/daily/2026-12-06.json",
+      "excluded_record_count": 251,
+      "generated_at": "2026-12-06T14:30:43+00:00",
+      "harvest_status": "PARTIAL",
+      "metadata_conflict_count": 0,
+      "mode": "daily",
+      "new_record_count": 1,
+      "period": "2026-12-06",
+      "record_count": 4,
+      "report_url": null,
+      "retraction_flag_count": 0,
+      "retrieved_record_count": 264,
+      "review_record_count": 9,
+      "screening_status": "SCREENED",
+      "source_error_count": 2
     },
     {
       "data_url": "data/daily-runs/2026-12-05-run47530509696-a1.json",
@@ -2517,7 +2551,7 @@
       "source_error_count": 0
     }
   ],
-  "generated_at": "2026-12-05T14:29:53+00:00",
+  "generated_at": "2026-12-06T14:30:43+00:00",
   "project": "UPF26",
   "schema_version": 4
 }

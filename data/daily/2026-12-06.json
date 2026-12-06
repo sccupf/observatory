@@ -1,0 +1,147 @@
+{
+  "excluded_record_count": 251,
+  "generated_at": "2026-12-06T14:30:43+00:00",
+  "guardrails": {
+    "classification": "Automated evidence monitoring does not create a final NOVA classification or health judgement.",
+    "confidence": "No collapsed overall confidence score is generated.",
+    "metadata_corroboration": "Index agreement is metadata corroboration, not independent scientific corroboration.",
+    "screening": "Public snapshots include only INCLUDED records. REVIEW candidates remain private for human corroboration and EXCLUDED candidates remain archived privately for audit."
+  },
+  "harvest_status": "PARTIAL",
+  "included_record_count": 4,
+  "metadata_conflict_count": 0,
+  "mode": "daily",
+  "new_record_count": 1,
+  "period_source_since": "2026-12-03",
+  "project": "UPF26",
+  "record_count": 4,
+  "records": [
+    {
+      "doi": "10.1016/j.jped.2026.101659",
+      "index_source_count": 1,
+      "is_new": true,
+      "is_retracted": false,
+      "journal": "Jornal de pediatria",
+      "metadata_status": "single_index",
+      "published_date": "2026-12-05",
+      "query_ids": [
+        "biomarkers_omics",
+        "intervention_trials",
+        "longitudinal_records",
+        "nova_food_classification",
+        "nutrition_exposure",
+        "policy_guidance",
+        "processing_methods",
+        "upf_core"
+      ],
+      "record_id": "3e9fcc5e490091e7b691a1b3",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "pubmed"
+      ],
+      "title": "Obesogenic environments in early life: ultra-processed foods, behavioral programming and health trajectories.",
+      "triage_tags": [
+        "classification"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143111/"
+    },
+    {
+      "doi": "",
+      "index_source_count": 1,
+      "is_new": false,
+      "is_retracted": false,
+      "journal": "Frontiers in nutrition",
+      "metadata_status": "single_index",
+      "published_date": "2026-12-03",
+      "query_ids": [
+        "nutrition_exposure"
+      ],
+      "record_id": "d9ee4a417c2615cd4e6e1602",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "europe_pmc"
+      ],
+      "title": "Sleep duration and ultra-processed food consumption among children with obesity in Primary Health Care",
+      "triage_tags": [
+        "classification",
+        "exposure",
+        "health_outcomes",
+        "nutrition"
+      ],
+      "url": "https://europepmc.org/article/MED/PMC13823686"
+    },
+    {
+      "doi": "10.1126/science.zf3h0k0",
+      "index_source_count": 1,
+      "is_new": false,
+      "is_retracted": false,
+      "journal": "AAAS Articles DO Group",
+      "metadata_status": "single_index",
+      "published_date": "2026-12-03",
+      "query_ids": [
+        "upf_core"
+      ],
+      "record_id": "6694357af656e56f68b7f835",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "openalex"
+      ],
+      "title": "Researchers baffled by U.S. rollout of ultraprocessed food definition",
+      "triage_tags": [
+        "classification"
+      ],
+      "url": "https://doi.org/10.1126/science.zf3h0k0"
+    },
+    {
+      "doi": "",
+      "index_source_count": 1,
+      "is_new": false,
+      "is_retracted": false,
+      "journal": "Frontiers in nutrition",
+      "metadata_status": "single_index",
+      "published_date": "2026-12-03",
+      "query_ids": [
+        "nutrition_exposure"
+      ],
+      "record_id": "7ffa3ea86d0e7c83f6dc2950",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "europe_pmc"
+      ],
+      "title": "Eating habits and attitude toward the consumption of ultra-processed foods as determinants of gastrointestinal function in university students",
+      "triage_tags": [
+        "classification",
+        "exposure",
+        "nutrition"
+      ],
+      "url": "https://europepmc.org/article/MED/PMC13823558"
+    }
+  ],
+  "relevance_gate_version": "1.2.0",
+  "report_available": false,
+  "retraction_flag_count": 0,
+  "retrieved_record_count": 264,
+  "review_record_count": 9,
+  "schema_version": 3,
+  "source_commit": "c85cdf6fa38c8be532f27bbfcd5ab455fd5c331a",
+  "source_counts": {
+    "europe_pmc": 2,
+    "openalex": 1,
+    "pubmed": 1
+  },
+  "source_error_count": 2,
+  "theme_counts": {
+    "classification": 4,
+    "exposure": 2,
+    "health_outcomes": 1,
+    "nutrition": 2
+  }
+}

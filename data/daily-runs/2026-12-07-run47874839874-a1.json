@@ -1,0 +1,100 @@
+{
+  "archive_type": "IMMUTABLE_RUN_SNAPSHOT",
+  "excluded_record_count": 259,
+  "generated_at": "2026-12-07T17:12:26+00:00",
+  "guardrails": {
+    "classification": "Automated evidence monitoring does not create a final NOVA classification or health judgement.",
+    "confidence": "No collapsed overall confidence score is generated.",
+    "metadata_corroboration": "Index agreement is metadata corroboration, not independent scientific corroboration.",
+    "screening": "Public snapshots include only INCLUDED records. REVIEW candidates remain private for human corroboration and EXCLUDED candidates remain archived privately for audit."
+  },
+  "harvest_status": "COMPLETE",
+  "included_record_count": 2,
+  "metadata_conflict_count": 0,
+  "mode": "daily",
+  "new_record_count": 0,
+  "period_source_since": "2026-12-04",
+  "project": "UPF26",
+  "record_count": 2,
+  "records": [
+    {
+      "doi": "10.1111/dom.71661",
+      "index_source_count": 2,
+      "is_new": false,
+      "is_retracted": false,
+      "journal": "Diabetes, obesity & metabolism",
+      "metadata_status": "multi_index",
+      "published_date": "2026-12-06",
+      "query_ids": [
+        "nova_food_classification",
+        "processing_methods",
+        "upf_core"
+      ],
+      "record_id": "ad4ac82947833128df1d3904",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "europe_pmc",
+        "pubmed"
+      ],
+      "title": "Adversarial Collaboration and the Provenance Impasse in Ultra-Processed Food Research.",
+      "triage_tags": [
+        "classification",
+        "health_outcomes"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43145605/"
+    },
+    {
+      "doi": "10.1016/j.jped.2026.101659",
+      "index_source_count": 2,
+      "is_new": false,
+      "is_retracted": false,
+      "journal": "Jornal de pediatria",
+      "metadata_status": "multi_index",
+      "published_date": "2026-12-05",
+      "query_ids": [
+        "biomarkers_omics",
+        "intervention_trials",
+        "longitudinal_records",
+        "nova_food_classification",
+        "nutrition_exposure",
+        "policy_guidance",
+        "processing_methods",
+        "upf_core"
+      ],
+      "record_id": "3e9fcc5e490091e7b691a1b3",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "openalex",
+        "pubmed"
+      ],
+      "title": "Obesogenic environments in early life: ultra-processed foods, behavioral programming and health trajectories.",
+      "triage_tags": [
+        "classification"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143111/"
+    }
+  ],
+  "relevance_gate_version": "1.2.0",
+  "report_available": false,
+  "retraction_flag_count": 0,
+  "retrieved_record_count": 311,
+  "review_record_count": 50,
+  "run_attempt": 1,
+  "run_id": "47874839874",
+  "schema_version": 3,
+  "source_commit": "8b8e2b331fe13dfed1d3d22ab9e5650f046ec53f",
+  "source_counts": {
+    "europe_pmc": 1,
+    "openalex": 1,
+    "pubmed": 2
+  },
+  "source_error_count": 0,
+  "theme_counts": {
+    "classification": 2,
+    "health_outcomes": 1
+  }
+}

@@ -1,9 +1,9 @@
 {
   "aggregation": "deduplicated latest-per-day snapshots from ONE relevance gate version; incompatible gate revisions excluded from roll-up but retained for historical audit; immutable run revisions preserved separately",
   "coverage_note": "1 calendar day(s) have no daily snapshot. 2 source error(s) recorded.",
-  "excluded_record_count": 1498,
+  "excluded_record_count": 1444,
   "expected_calendar_days": 7,
-  "generated_at": "2026-12-07T10:42:28+00:00",
+  "generated_at": "2026-12-07T17:12:26+00:00",
   "guardrails": {
     "classification": "Automated evidence monitoring does not create a final NOVA classification or health judgement.",
     "confidence": "No collapsed overall confidence score is generated.",
@@ -11,19 +11,19 @@
     "screening": "Public snapshots include only INCLUDED records. REVIEW candidates remain private for human corroboration and EXCLUDED candidates remain archived privately for audit."
   },
   "harvest_status": "PARTIAL",
-  "included_record_count": 32,
+  "included_record_count": 31,
   "metadata_conflict_count": 0,
   "missing_daily_snapshot_count": 1,
   "missing_daily_snapshot_dates": [
     "2026-12-02"
   ],
   "mode": "monthly",
-  "new_record_count": 2,
+  "new_record_count": 3,
   "omitted_gate_versions": [],
   "omitted_incompatible_gate_days": 0,
   "period_source_since": "2026-11-28",
   "project": "UPF26",
-  "record_count": 32,
+  "record_count": 31,
   "records": [
     {
       "doi": "10.1073/pnas.2640180123",
@@ -203,7 +203,9 @@
       "query_ids": [
         "intervention_trials",
         "nova_food_classification",
-        "policy_guidance"
+        "nutrition_exposure",
+        "policy_guidance",
+        "upf_core"
       ],
       "record_id": "3d6170ae594e6eb1ecdb8630",
       "relevance_gate_version": "1.2.0",
@@ -340,6 +342,8 @@
       "published_date": "2026-11-30",
       "query_ids": [
         "formulation_signals",
+        "nova_food_classification",
+        "nutrition_exposure",
         "processing_methods"
       ],
       "record_id": "55bf1fe39d405d2dcca97646",
@@ -392,7 +396,8 @@
       "metadata_status": "single_index",
       "published_date": "2026-11-30",
       "query_ids": [
-        "formulation_signals"
+        "formulation_signals",
+        "nova_food_classification"
       ],
       "record_id": "0b085783b96bd69fdb977b16",
       "relevance_gate_version": "1.2.0",
@@ -529,7 +534,9 @@
         "formulation_signals",
         "intervention_trials",
         "nova_food_classification",
-        "policy_guidance"
+        "nutrition_exposure",
+        "policy_guidance",
+        "upf_core"
       ],
       "record_id": "e2e481eb5e57a75fb69cc9bd",
       "relevance_gate_version": "1.2.0",
@@ -631,13 +638,13 @@
     {
       "doi": "10.3390/nu18234041",
       "index_source_count": 1,
-      "is_new": false,
+      "is_new": true,
       "is_retracted": false,
       "journal": "Nutrients",
       "metadata_status": "single_index",
       "published_date": "2026-11-30",
       "query_ids": [
-        "intervention_trials"
+        "nova_food_classification"
       ],
       "record_id": "93d3648c842fe92f861094fe",
       "relevance_gate_version": "1.2.0",
@@ -663,9 +670,7 @@
       "metadata_status": "single_index",
       "published_date": "2026-12-03",
       "query_ids": [
-        "nova_food_classification",
-        "nutrition_exposure",
-        "upf_core"
+        "nutrition_exposure"
       ],
       "record_id": "d9ee4a417c2615cd4e6e1602",
       "relevance_gate_version": "1.2.0",
@@ -692,8 +697,7 @@
       "metadata_status": "single_index",
       "published_date": "2026-12-03",
       "query_ids": [
-        "nutrition_exposure",
-        "upf_core"
+        "nutrition_exposure"
       ],
       "record_id": "7ffa3ea86d0e7c83f6dc2950",
       "relevance_gate_version": "1.2.0",
@@ -794,7 +798,7 @@
     {
       "doi": "10.56238/isevjhv5n4-004",
       "index_source_count": 1,
-      "is_new": false,
+      "is_new": true,
       "is_retracted": false,
       "journal": "International Seven Journal of Health Research",
       "metadata_status": "single_index",
@@ -852,21 +856,23 @@
     },
     {
       "doi": "10.1111/dom.71661",
-      "index_source_count": 1,
-      "is_new": true,
+      "index_source_count": 2,
+      "is_new": false,
       "is_retracted": false,
       "journal": "Diabetes, obesity & metabolism",
-      "metadata_status": "single_index",
+      "metadata_status": "multi_index",
       "published_date": "2026-12-06",
       "query_ids": [
         "nova_food_classification",
-        "processing_methods"
+        "processing_methods",
+        "upf_core"
       ],
       "record_id": "ad4ac82947833128df1d3904",
       "relevance_gate_version": "1.2.0",
       "relevance_rule": "DIRECT_UPF_TERM",
       "relevance_status": "INCLUDED",
       "source_names": [
+        "europe_pmc",
         "pubmed"
       ],
       "title": "Adversarial Collaboration and the Provenance Impasse in Ultra-Processed Food Research.",
@@ -875,48 +881,24 @@
         "health_outcomes"
       ],
       "url": "https://pubmed.ncbi.nlm.nih.gov/43145605/"
-    },
-    {
-      "doi": "10.1016/j.medcli.2026.107682",
-      "index_source_count": 1,
-      "is_new": false,
-      "is_retracted": false,
-      "journal": "Medicina clinica",
-      "metadata_status": "single_index",
-      "published_date": "2026-12-01",
-      "query_ids": [
-        "upf_core"
-      ],
-      "record_id": "9426017168915b2d4abc6979",
-      "relevance_gate_version": "1.2.0",
-      "relevance_rule": "DIRECT_UPF_TERM",
-      "relevance_status": "INCLUDED",
-      "source_names": [
-        "pubmed"
-      ],
-      "title": "Ultra-processed foods and health: Evidence, scientific debate, and implications for clinical practice.",
-      "triage_tags": [
-        "classification"
-      ],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42981829/"
     }
   ],
   "relevance_gate_version": "1.2.0",
   "report_available": false,
   "retraction_flag_count": 0,
-  "retrieved_record_count": 1859,
-  "review_record_count": 268,
+  "retrieved_record_count": 1773,
+  "review_record_count": 259,
   "rollup_days": 6,
   "schema_version": 3,
   "source_commit": "8b8e2b331fe13dfed1d3d22ab9e5650f046ec53f",
   "source_counts": {
-    "europe_pmc": 7,
+    "europe_pmc": 8,
     "openalex": 16,
-    "pubmed": 16
+    "pubmed": 15
   },
   "source_error_count": 2,
   "theme_counts": {
-    "classification": 31,
+    "classification": 30,
     "exposure": 19,
     "health_outcomes": 11,
     "intervention": 2,

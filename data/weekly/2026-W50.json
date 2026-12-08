@@ -1,9 +1,9 @@
 {
   "aggregation": "deduplicated latest-per-day snapshots from ONE relevance gate version; incompatible gate revisions excluded from roll-up but retained for historical audit; immutable run revisions preserved separately",
   "coverage_note": "All calendar days to date have compatible screened snapshots without source errors.",
-  "excluded_record_count": 259,
-  "expected_calendar_days": 1,
-  "generated_at": "2026-12-07T17:12:26+00:00",
+  "excluded_record_count": 500,
+  "expected_calendar_days": 2,
+  "generated_at": "2026-12-08T16:53:33+00:00",
   "guardrails": {
     "classification": "Automated evidence monitoring does not create a final NOVA classification or health judgement.",
     "confidence": "No collapsed overall confidence score is generated.",
@@ -11,21 +11,21 @@
     "screening": "Public snapshots include only INCLUDED records. REVIEW candidates remain private for human corroboration and EXCLUDED candidates remain archived privately for audit."
   },
   "harvest_status": "COMPLETE",
-  "included_record_count": 2,
+  "included_record_count": 6,
   "metadata_conflict_count": 0,
   "missing_daily_snapshot_count": 0,
   "missing_daily_snapshot_dates": [],
   "mode": "weekly",
-  "new_record_count": 0,
+  "new_record_count": 4,
   "omitted_gate_versions": [],
   "omitted_incompatible_gate_days": 0,
   "period_source_since": "2026-12-04",
   "project": "UPF26",
-  "record_count": 2,
+  "record_count": 6,
   "records": [
     {
       "doi": "10.1111/dom.71661",
-      "index_source_count": 2,
+      "index_source_count": 3,
       "is_new": false,
       "is_retracted": false,
       "journal": "Diabetes, obesity & metabolism",
@@ -42,6 +42,7 @@
       "relevance_status": "INCLUDED",
       "source_names": [
         "europe_pmc",
+        "openalex",
         "pubmed"
       ],
       "title": "Adversarial Collaboration and the Provenance Impasse in Ultra-Processed Food Research.",
@@ -82,24 +83,134 @@
         "classification"
       ],
       "url": "https://pubmed.ncbi.nlm.nih.gov/43143111/"
+    },
+    {
+      "doi": "10.1111/obr.70270",
+      "index_source_count": 2,
+      "is_new": true,
+      "is_retracted": false,
+      "journal": "Obesity reviews : an official journal of the International Association for the Study of Obesity",
+      "metadata_status": "multi_index",
+      "published_date": "2026-12-08",
+      "query_ids": [
+        "longitudinal_records",
+        "policy_guidance",
+        "upf_core"
+      ],
+      "record_id": "e631e7a1fda1fccebc5473cd",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "crossref",
+        "pubmed"
+      ],
+      "title": "Ultra-Processed Food and Obesity: A World Obesity Federation Perspective.",
+      "triage_tags": [
+        "classification",
+        "health_outcomes",
+        "policy"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43152347/"
+    },
+    {
+      "doi": "10.1161/circulationaha.126.084602",
+      "index_source_count": 1,
+      "is_new": true,
+      "is_retracted": false,
+      "journal": "Circulation",
+      "metadata_status": "single_index",
+      "published_date": "2026-12-08",
+      "query_ids": [
+        "policy_guidance",
+        "upf_core"
+      ],
+      "record_id": "3506f285cb3c1f59d1db3e2f",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "pubmed"
+      ],
+      "title": "Patient Corner for \"Guidance for Addressing Ultraprocessed Foods in Public Policy\".",
+      "triage_tags": [
+        "classification",
+        "policy"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43152229/"
+    },
+    {
+      "doi": "10.1161/circulationaha.126.083869",
+      "index_source_count": 2,
+      "is_new": true,
+      "is_retracted": false,
+      "journal": "Circulation",
+      "metadata_status": "multi_index",
+      "published_date": "2026-12-08",
+      "query_ids": [
+        "policy_guidance",
+        "upf_core"
+      ],
+      "record_id": "4f9001facf357c647acc5d93",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "crossref",
+        "pubmed"
+      ],
+      "title": "Guidance for Addressing Ultraprocessed Foods in Public Policy.",
+      "triage_tags": [
+        "classification",
+        "policy"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43152225/"
+    },
+    {
+      "doi": "10.5281/zenodo.24940457",
+      "index_source_count": 1,
+      "is_new": true,
+      "is_retracted": false,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "metadata_status": "single_index",
+      "published_date": "2026-12-07",
+      "query_ids": [
+        "upf_core"
+      ],
+      "record_id": "763faf29822c41a315c11630",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "openalex"
+      ],
+      "title": "Dataset and Experimental Instrument: Algorithmic Food Marketing, Front-of-Pack Nutrition Labelling, and Ultra-Processed Food Choices in Nigeria (N = 265)",
+      "triage_tags": [
+        "classification",
+        "nutrition"
+      ],
+      "url": "https://doi.org/10.5281/zenodo.24940457"
     }
   ],
   "relevance_gate_version": "1.2.0",
   "report_available": false,
   "retraction_flag_count": 0,
-  "retrieved_record_count": 311,
-  "review_record_count": 50,
-  "rollup_days": 1,
+  "retrieved_record_count": 605,
+  "review_record_count": 97,
+  "rollup_days": 2,
   "schema_version": 3,
   "source_commit": "8b8e2b331fe13dfed1d3d22ab9e5650f046ec53f",
   "source_counts": {
+    "crossref": 2,
     "europe_pmc": 1,
-    "openalex": 1,
-    "pubmed": 2
+    "openalex": 3,
+    "pubmed": 5
   },
   "source_error_count": 0,
   "theme_counts": {
-    "classification": 2,
-    "health_outcomes": 1
+    "classification": 6,
+    "health_outcomes": 2,
+    "nutrition": 1,
+    "policy": 3
   }
 }

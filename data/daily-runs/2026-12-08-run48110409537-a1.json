@@ -1,0 +1,211 @@
+{
+  "archive_type": "IMMUTABLE_RUN_SNAPSHOT",
+  "excluded_record_count": 241,
+  "generated_at": "2026-12-08T16:53:33+00:00",
+  "guardrails": {
+    "classification": "Automated evidence monitoring does not create a final NOVA classification or health judgement.",
+    "confidence": "No collapsed overall confidence score is generated.",
+    "metadata_corroboration": "Index agreement is metadata corroboration, not independent scientific corroboration.",
+    "screening": "Public snapshots include only INCLUDED records. REVIEW candidates remain private for human corroboration and EXCLUDED candidates remain archived privately for audit."
+  },
+  "harvest_status": "COMPLETE",
+  "included_record_count": 6,
+  "metadata_conflict_count": 0,
+  "mode": "daily",
+  "new_record_count": 4,
+  "period_source_since": "2026-12-05",
+  "project": "UPF26",
+  "record_count": 6,
+  "records": [
+    {
+      "doi": "10.1111/obr.70270",
+      "index_source_count": 2,
+      "is_new": true,
+      "is_retracted": false,
+      "journal": "Obesity reviews : an official journal of the International Association for the Study of Obesity",
+      "metadata_status": "multi_index",
+      "published_date": "2026-12-08",
+      "query_ids": [
+        "longitudinal_records",
+        "policy_guidance",
+        "upf_core"
+      ],
+      "record_id": "e631e7a1fda1fccebc5473cd",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "crossref",
+        "pubmed"
+      ],
+      "title": "Ultra-Processed Food and Obesity: A World Obesity Federation Perspective.",
+      "triage_tags": [
+        "classification",
+        "health_outcomes",
+        "policy"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43152347/"
+    },
+    {
+      "doi": "10.1161/circulationaha.126.084602",
+      "index_source_count": 1,
+      "is_new": true,
+      "is_retracted": false,
+      "journal": "Circulation",
+      "metadata_status": "single_index",
+      "published_date": "2026-12-08",
+      "query_ids": [
+        "policy_guidance",
+        "upf_core"
+      ],
+      "record_id": "3506f285cb3c1f59d1db3e2f",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "pubmed"
+      ],
+      "title": "Patient Corner for \"Guidance for Addressing Ultraprocessed Foods in Public Policy\".",
+      "triage_tags": [
+        "classification",
+        "policy"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43152229/"
+    },
+    {
+      "doi": "10.1161/circulationaha.126.083869",
+      "index_source_count": 2,
+      "is_new": true,
+      "is_retracted": false,
+      "journal": "Circulation",
+      "metadata_status": "multi_index",
+      "published_date": "2026-12-08",
+      "query_ids": [
+        "policy_guidance",
+        "upf_core"
+      ],
+      "record_id": "4f9001facf357c647acc5d93",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "crossref",
+        "pubmed"
+      ],
+      "title": "Guidance for Addressing Ultraprocessed Foods in Public Policy.",
+      "triage_tags": [
+        "classification",
+        "policy"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43152225/"
+    },
+    {
+      "doi": "10.5281/zenodo.24940457",
+      "index_source_count": 1,
+      "is_new": true,
+      "is_retracted": false,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "metadata_status": "single_index",
+      "published_date": "2026-12-07",
+      "query_ids": [
+        "upf_core"
+      ],
+      "record_id": "763faf29822c41a315c11630",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "openalex"
+      ],
+      "title": "Dataset and Experimental Instrument: Algorithmic Food Marketing, Front-of-Pack Nutrition Labelling, and Ultra-Processed Food Choices in Nigeria (N = 265)",
+      "triage_tags": [
+        "classification",
+        "nutrition"
+      ],
+      "url": "https://doi.org/10.5281/zenodo.24940457"
+    },
+    {
+      "doi": "10.1111/dom.71661",
+      "index_source_count": 3,
+      "is_new": false,
+      "is_retracted": false,
+      "journal": "Diabetes, obesity & metabolism",
+      "metadata_status": "multi_index",
+      "published_date": "2026-12-06",
+      "query_ids": [
+        "nova_food_classification",
+        "processing_methods",
+        "upf_core"
+      ],
+      "record_id": "ad4ac82947833128df1d3904",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "europe_pmc",
+        "openalex",
+        "pubmed"
+      ],
+      "title": "Adversarial Collaboration and the Provenance Impasse in Ultra-Processed Food Research.",
+      "triage_tags": [
+        "classification",
+        "health_outcomes"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43145605/"
+    },
+    {
+      "doi": "10.1016/j.jped.2026.101659",
+      "index_source_count": 2,
+      "is_new": false,
+      "is_retracted": false,
+      "journal": "Jornal de pediatria",
+      "metadata_status": "multi_index",
+      "published_date": "2026-12-05",
+      "query_ids": [
+        "biomarkers_omics",
+        "intervention_trials",
+        "longitudinal_records",
+        "nova_food_classification",
+        "nutrition_exposure",
+        "policy_guidance",
+        "processing_methods",
+        "upf_core"
+      ],
+      "record_id": "3e9fcc5e490091e7b691a1b3",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "openalex",
+        "pubmed"
+      ],
+      "title": "Obesogenic environments in early life: ultra-processed foods, behavioral programming and health trajectories.",
+      "triage_tags": [
+        "classification"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143111/"
+    }
+  ],
+  "relevance_gate_version": "1.2.0",
+  "report_available": false,
+  "retraction_flag_count": 0,
+  "retrieved_record_count": 294,
+  "review_record_count": 47,
+  "run_attempt": 1,
+  "run_id": "48110409537",
+  "schema_version": 3,
+  "source_commit": "8b8e2b331fe13dfed1d3d22ab9e5650f046ec53f",
+  "source_counts": {
+    "crossref": 2,
+    "europe_pmc": 1,
+    "openalex": 3,
+    "pubmed": 5
+  },
+  "source_error_count": 0,
+  "theme_counts": {
+    "classification": 6,
+    "health_outcomes": 2,
+    "nutrition": 1,
+    "policy": 3
+  }
+}

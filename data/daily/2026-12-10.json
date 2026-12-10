@@ -1,0 +1,483 @@
+{
+  "excluded_record_count": 279,
+  "generated_at": "2026-12-10T20:59:03+00:00",
+  "guardrails": {
+    "classification": "Automated evidence monitoring does not create a final NOVA classification or health judgement.",
+    "confidence": "No collapsed overall confidence score is generated.",
+    "metadata_corroboration": "Index agreement is metadata corroboration, not independent scientific corroboration.",
+    "screening": "Public snapshots include only INCLUDED records. REVIEW candidates remain private for human corroboration and EXCLUDED candidates remain archived privately for audit."
+  },
+  "harvest_status": "COMPLETE",
+  "included_record_count": 15,
+  "metadata_conflict_count": 0,
+  "mode": "daily",
+  "new_record_count": 9,
+  "period_source_since": "2026-12-07",
+  "project": "UPF26",
+  "record_count": 15,
+  "records": [
+    {
+      "doi": "10.1126/science.aeo9273",
+      "index_source_count": 1,
+      "is_new": true,
+      "is_retracted": false,
+      "journal": "Science",
+      "metadata_status": "single_index",
+      "published_date": "2026-12-10",
+      "query_ids": [
+        "biomarkers_omics",
+        "formulation_signals",
+        "neurological_outcomes",
+        "nutrition_exposure",
+        "upf_core"
+      ],
+      "record_id": "34463146c72f2f1416050299",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "crossref"
+      ],
+      "title": "U.S. rollout of ultraprocessed food definition baffles researchers",
+      "triage_tags": [
+        "classification",
+        "nutrition"
+      ],
+      "url": "https://doi.org/10.1126/science.aeo9273"
+    },
+    {
+      "doi": "10.1136/bmj-2026-101708",
+      "index_source_count": 2,
+      "is_new": true,
+      "is_retracted": false,
+      "journal": "BMJ (Clinical research ed.)",
+      "metadata_status": "multi_index",
+      "published_date": "2026-12-09",
+      "query_ids": [
+        "upf_core"
+      ],
+      "record_id": "c6fd5573b091075ed7af1c6a",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "openalex",
+        "pubmed"
+      ],
+      "title": "Ultraprocessed foods: US government proposes new definition.",
+      "triage_tags": [
+        "classification",
+        "policy"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43160804/"
+    },
+    {
+      "doi": "10.1186/s12888-026-08922-0",
+      "index_source_count": 1,
+      "is_new": true,
+      "is_retracted": false,
+      "journal": "BMC Psychiatry",
+      "metadata_status": "single_index",
+      "published_date": "2026-12-09",
+      "query_ids": [
+        "upf_core"
+      ],
+      "record_id": "203b49850b0959593f30c5a8",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "openalex"
+      ],
+      "title": "Ultra-processed food intake, adiposity, and NMR-derived metabolic markers in adults with schizophrenia-spectrum disorder or autism spectrum disorder: a cross-sectional study",
+      "triage_tags": [
+        "classification",
+        "exposure"
+      ],
+      "url": "https://doi.org/10.1186/s12888-026-08922-0"
+    },
+    {
+      "doi": "10.1080/19490976.2026.2773830",
+      "index_source_count": 2,
+      "is_new": true,
+      "is_retracted": false,
+      "journal": "Gut microbes",
+      "metadata_status": "multi_index",
+      "published_date": "2026-12-09",
+      "query_ids": [
+        "upf_core"
+      ],
+      "record_id": "82f080928076312e58a09bfc",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "europe_pmc",
+        "openalex"
+      ],
+      "title": "Ultra-processed food intake, Crohn's disease risk, and associated multi-omic profiles in first-degree relatives.",
+      "triage_tags": [
+        "biomarkers",
+        "classification",
+        "exposure",
+        "health_outcomes",
+        "linked_records",
+        "mechanisms"
+      ],
+      "url": "https://europepmc.org/article/MED/43158598"
+    },
+    {
+      "doi": "10.1016/j.jand.2026.156955",
+      "index_source_count": 2,
+      "is_new": true,
+      "is_retracted": false,
+      "journal": "Journal of the Academy of Nutrition and Dietetics",
+      "metadata_status": "multi_index",
+      "published_date": "2026-12-09",
+      "query_ids": [
+        "longitudinal_records",
+        "nutrition_exposure",
+        "upf_core"
+      ],
+      "record_id": "0c66ffb9e81b78b6e8eedc77",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "europe_pmc",
+        "pubmed"
+      ],
+      "title": "Ultra-Processed Food Consumption Associated with Accelerated Epigenetic Age: A Cross-Sectional Analysis of the Health and Retirement Study.",
+      "triage_tags": [
+        "classification",
+        "exposure",
+        "health_outcomes",
+        "linked_records",
+        "mechanisms",
+        "nutrition"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43160425/"
+    },
+    {
+      "doi": "10.64898/2026.12.07.26369905",
+      "index_source_count": 1,
+      "is_new": true,
+      "is_retracted": false,
+      "journal": "medRxiv",
+      "metadata_status": "single_index",
+      "published_date": "2026-12-09",
+      "query_ids": [
+        "upf_core"
+      ],
+      "record_id": "73c577b3ed088e600b3e0758",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "openalex"
+      ],
+      "title": "UPFinder-beta, a large language model to automatically classify food processing levels and identify ultra-processed foods in NHANES according to the Nova framework: a cross-sectional validation study",
+      "triage_tags": [
+        "classification",
+        "methodology"
+      ],
+      "url": "https://doi.org/10.64898/2026.12.07.26369905"
+    },
+    {
+      "doi": "10.1016/j.jand.2026.156954",
+      "index_source_count": 2,
+      "is_new": true,
+      "is_retracted": false,
+      "journal": "Journal of the Academy of Nutrition and Dietetics",
+      "metadata_status": "multi_index",
+      "published_date": "2026-12-09",
+      "query_ids": [
+        "nova_food_classification",
+        "nutrition_exposure",
+        "policy_guidance",
+        "processing_methods",
+        "upf_core"
+      ],
+      "record_id": "f66d7455a0fbd2e0b2e65df5",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "europe_pmc",
+        "pubmed"
+      ],
+      "title": "Reliability of the Nova System to Assess Ultra-Processed Food Intake Using 24-Hour Interviewer-Administered Dietary Recalls: Duplicate Ratings of 2,123 Foods.",
+      "triage_tags": [
+        "classification",
+        "exposure",
+        "formulation",
+        "health_outcomes",
+        "intervention",
+        "methodology",
+        "nutrition",
+        "policy"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43160423/"
+    },
+    {
+      "doi": "10.5409/wjcp.120921",
+      "index_source_count": 3,
+      "is_new": false,
+      "is_retracted": false,
+      "journal": "World journal of clinical pediatrics",
+      "metadata_status": "multi_index",
+      "published_date": "2026-12-09",
+      "query_ids": [
+        "intervention_trials",
+        "nutrition_exposure",
+        "policy_guidance",
+        "upf_core"
+      ],
+      "record_id": "908f25ea6ea5400e427f57d7",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "europe_pmc",
+        "openalex",
+        "pubmed"
+      ],
+      "title": "Prefrontal cortex immaturity and reward circuit hijacking: Why anti-obesity policies fail to protect children from ultra-processed food overconsumption.",
+      "triage_tags": [
+        "classification",
+        "exposure",
+        "formulation",
+        "health_outcomes",
+        "intervention",
+        "mechanisms",
+        "nutrition",
+        "policy"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42964675/"
+    },
+    {
+      "doi": "10.1017/s0954422426100572",
+      "index_source_count": 1,
+      "is_new": true,
+      "is_retracted": false,
+      "journal": "Nutrition Research Reviews",
+      "metadata_status": "single_index",
+      "published_date": "2026-12-09",
+      "query_ids": [
+        "nova_food_classification",
+        "upf_core"
+      ],
+      "record_id": "560a53659e020fd24fd848a5",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "openalex"
+      ],
+      "title": "Nova-classified ultra-processed foods and the Bradford Hill viewpoints: a critical methodological review",
+      "triage_tags": [
+        "classification",
+        "methodology",
+        "nutrition"
+      ],
+      "url": "https://doi.org/10.1017/s0954422426100572"
+    },
+    {
+      "doi": "10.1186/s12916-026-05448-w",
+      "index_source_count": 1,
+      "is_new": true,
+      "is_retracted": false,
+      "journal": "BMC Medicine",
+      "metadata_status": "single_index",
+      "published_date": "2026-12-09",
+      "query_ids": [
+        "upf_core"
+      ],
+      "record_id": "3dc22debce4ffe72f2dbad98",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "NOVA_FOOD_CONTEXT",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "openalex"
+      ],
+      "title": "Integrative metabolomics and proteomics analysis of NOVA food groups and associations with inflammatory bowel disease risk",
+      "triage_tags": [
+        "biomarkers",
+        "classification",
+        "health_outcomes",
+        "mechanisms"
+      ],
+      "url": "https://doi.org/10.1186/s12916-026-05448-w"
+    },
+    {
+      "doi": "10.20944/preprints202612.0787.v1",
+      "index_source_count": 1,
+      "is_new": false,
+      "is_retracted": false,
+      "journal": "Preprints.org",
+      "metadata_status": "single_index",
+      "published_date": "2026-12-08",
+      "query_ids": [
+        "upf_core"
+      ],
+      "record_id": "d3f787c87031dba8b78b467f",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "openalex"
+      ],
+      "title": "Ultra-Processed Foods and Disease: The Possible Role of Packaging and Additives",
+      "triage_tags": [
+        "additives",
+        "classification",
+        "health_outcomes"
+      ],
+      "url": "https://doi.org/10.20944/preprints202612.0787.v1"
+    },
+    {
+      "doi": "10.1111/obr.70270",
+      "index_source_count": 3,
+      "is_new": false,
+      "is_retracted": false,
+      "journal": "Obesity reviews : an official journal of the International Association for the Study of Obesity",
+      "metadata_status": "multi_index",
+      "published_date": "2026-12-08",
+      "query_ids": [
+        "formulation_signals",
+        "intervention_trials",
+        "nova_food_classification",
+        "nutrition_exposure",
+        "policy_guidance",
+        "upf_core"
+      ],
+      "record_id": "e631e7a1fda1fccebc5473cd",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "europe_pmc",
+        "openalex",
+        "pubmed"
+      ],
+      "title": "Ultra-Processed Food and Obesity: A World Obesity Federation Perspective.",
+      "triage_tags": [
+        "classification",
+        "health_outcomes",
+        "policy"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43152347/"
+    },
+    {
+      "doi": "10.1161/circulationaha.126.084602",
+      "index_source_count": 3,
+      "is_new": false,
+      "is_retracted": false,
+      "journal": "Circulation",
+      "metadata_status": "multi_index",
+      "published_date": "2026-12-08",
+      "query_ids": [
+        "policy_guidance",
+        "upf_core"
+      ],
+      "record_id": "3506f285cb3c1f59d1db3e2f",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "europe_pmc",
+        "openalex",
+        "pubmed"
+      ],
+      "title": "Patient Corner for \"Guidance for Addressing Ultraprocessed Foods in Public Policy\".",
+      "triage_tags": [
+        "classification",
+        "policy"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43152229/"
+    },
+    {
+      "doi": "10.1161/circulationaha.126.083869",
+      "index_source_count": 2,
+      "is_new": false,
+      "is_retracted": false,
+      "journal": "Circulation",
+      "metadata_status": "multi_index",
+      "published_date": "2026-12-08",
+      "query_ids": [
+        "policy_guidance",
+        "upf_core"
+      ],
+      "record_id": "4f9001facf357c647acc5d93",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "openalex",
+        "pubmed"
+      ],
+      "title": "Guidance for Addressing Ultraprocessed Foods in Public Policy.",
+      "triage_tags": [
+        "classification",
+        "policy"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43152225/"
+    },
+    {
+      "doi": "10.5281/zenodo.24959764",
+      "index_source_count": 1,
+      "is_new": false,
+      "is_retracted": false,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "metadata_status": "single_index",
+      "published_date": "2026-12-08",
+      "query_ids": [
+        "formulation_signals",
+        "intervention_trials",
+        "nova_food_classification",
+        "nutrition_exposure",
+        "upf_core"
+      ],
+      "record_id": "04ac8f257e95f3220b78da74",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "openalex"
+      ],
+      "title": "Comments to the HHS Proposed Definition of Ultra-Processed Food",
+      "triage_tags": [
+        "classification"
+      ],
+      "url": "https://doi.org/10.5281/zenodo.24959764"
+    }
+  ],
+  "relevance_gate_version": "1.2.0",
+  "report_available": false,
+  "retraction_flag_count": 0,
+  "retrieved_record_count": 342,
+  "review_record_count": 48,
+  "schema_version": 3,
+  "source_commit": "8b8e2b331fe13dfed1d3d22ab9e5650f046ec53f",
+  "source_counts": {
+    "crossref": 1,
+    "europe_pmc": 6,
+    "openalex": 12,
+    "pubmed": 7
+  },
+  "source_error_count": 0,
+  "theme_counts": {
+    "additives": 1,
+    "biomarkers": 2,
+    "classification": 15,
+    "exposure": 5,
+    "formulation": 2,
+    "health_outcomes": 7,
+    "intervention": 2,
+    "linked_records": 2,
+    "mechanisms": 4,
+    "methodology": 3,
+    "nutrition": 5,
+    "policy": 6
+  }
+}

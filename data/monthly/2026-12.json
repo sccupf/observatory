@@ -1,9 +1,9 @@
 {
   "aggregation": "deduplicated latest-per-day snapshots from ONE relevance gate version; incompatible gate revisions excluded from roll-up but retained for historical audit; immutable run revisions preserved separately",
   "coverage_note": "1 calendar day(s) have no daily snapshot. 2 source error(s) recorded.",
-  "excluded_record_count": 2963,
-  "expected_calendar_days": 13,
-  "generated_at": "2026-12-13T20:02:19+00:00",
+  "excluded_record_count": 3212,
+  "expected_calendar_days": 14,
+  "generated_at": "2026-12-14T22:50:32+00:00",
   "guardrails": {
     "classification": "Automated evidence monitoring does not create a final NOVA classification or health judgement.",
     "confidence": "No collapsed overall confidence score is generated.",
@@ -11,7 +11,7 @@
     "screening": "Public snapshots include only INCLUDED records. REVIEW candidates remain private for human corroboration and EXCLUDED candidates remain archived privately for audit."
   },
   "harvest_status": "PARTIAL",
-  "included_record_count": 59,
+  "included_record_count": 61,
   "metadata_conflict_count": 0,
   "missing_daily_snapshot_count": 1,
   "missing_daily_snapshot_dates": [
@@ -23,7 +23,7 @@
   "omitted_incompatible_gate_days": 0,
   "period_source_since": "2026-11-28",
   "project": "UPF26",
-  "record_count": 59,
+  "record_count": 61,
   "records": [
     {
       "doi": "10.1073/pnas.2640180123",
@@ -1637,21 +1637,12 @@
     {
       "doi": "10.36948/ijfmr.2026.v08i06.94185",
       "index_source_count": 1,
-      "is_new": true,
+      "is_new": false,
       "is_retracted": false,
       "journal": "International Journal For Multidisciplinary Research",
       "metadata_status": "single_index",
       "published_date": "2026-12-13",
       "query_ids": [
-        "biomarkers_omics",
-        "formulation_signals",
-        "intervention_trials",
-        "longitudinal_records",
-        "neurological_outcomes",
-        "nova_food_classification",
-        "nutrition_exposure",
-        "policy_guidance",
-        "processing_methods",
         "upf_core"
       ],
       "record_id": "43f06fc77f30375d2ce8751f",
@@ -1659,12 +1650,11 @@
       "relevance_rule": "DIRECT_UPF_TERM",
       "relevance_status": "INCLUDED",
       "source_names": [
-        "crossref"
+        "openalex"
       ],
       "title": "Class, Taste and Ultra-Processed Food: A Sociological Study of Adolescents in Mumbai's Private and Government Schools",
       "triage_tags": [
         "classification",
-        "exposure",
         "policy"
       ],
       "url": "https://doi.org/10.36948/ijfmr.2026.v08i06.94185"
@@ -1672,7 +1662,7 @@
     {
       "doi": "10.1016/j.mce.2026.112973",
       "index_source_count": 2,
-      "is_new": true,
+      "is_new": false,
       "is_retracted": false,
       "journal": "Molecular and cellular endocrinology",
       "metadata_status": "multi_index",
@@ -1706,36 +1696,100 @@
         "policy"
       ],
       "url": "https://pubmed.ncbi.nlm.nih.gov/43180055/"
+    },
+    {
+      "doi": "10.1017/s1368980026104212",
+      "index_source_count": 2,
+      "is_new": true,
+      "is_retracted": false,
+      "journal": "Public health nutrition",
+      "metadata_status": "multi_index",
+      "published_date": "2026-12-14",
+      "query_ids": [
+        "formulation_signals",
+        "nutrition_exposure",
+        "policy_guidance",
+        "upf_core"
+      ],
+      "record_id": "42a79a4f3dcfa7e87c3e2e09",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "europe_pmc",
+        "pubmed"
+      ],
+      "title": "Identifying ultra-processed foods in policy contexts: Evidence from Chile's Food Labelling Law.",
+      "triage_tags": [
+        "additives",
+        "classification",
+        "formulation",
+        "nutrition",
+        "policy"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43181446/"
+    },
+    {
+      "doi": "10.1017/s1368980026104224",
+      "index_source_count": 2,
+      "is_new": true,
+      "is_retracted": false,
+      "journal": "Public health nutrition",
+      "metadata_status": "multi_index",
+      "published_date": "2026-12-14",
+      "query_ids": [
+        "nutrition_exposure",
+        "policy_guidance",
+        "processing_methods",
+        "upf_core"
+      ],
+      "record_id": "a59352f5409b9667515c8b6d",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "europe_pmc",
+        "pubmed"
+      ],
+      "title": "Food and nutrition literacy on ultra-processed foods in urban South Africa: insights from adolescent girls and their caregivers: a qualitative study.",
+      "triage_tags": [
+        "classification",
+        "exposure",
+        "intervention",
+        "methodology",
+        "nutrition",
+        "policy"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43181459/"
     }
   ],
   "relevance_gate_version": "1.2.0",
   "report_available": false,
   "retraction_flag_count": 0,
-  "retrieved_record_count": 3639,
-  "review_record_count": 532,
-  "rollup_days": 12,
+  "retrieved_record_count": 3937,
+  "review_record_count": 574,
+  "rollup_days": 13,
   "schema_version": 3,
   "source_commit": "8b8e2b331fe13dfed1d3d22ab9e5650f046ec53f",
   "source_counts": {
-    "crossref": 1,
-    "europe_pmc": 19,
-    "openalex": 35,
-    "pubmed": 27
+    "europe_pmc": 21,
+    "openalex": 36,
+    "pubmed": 29
   },
   "source_error_count": 2,
   "theme_counts": {
-    "additives": 2,
+    "additives": 3,
     "biomarkers": 4,
-    "classification": 58,
+    "classification": 60,
     "exposure": 32,
-    "formulation": 3,
+    "formulation": 4,
     "health_outcomes": 24,
-    "intervention": 6,
+    "intervention": 7,
     "linked_records": 7,
     "mechanisms": 6,
-    "methodology": 8,
+    "methodology": 9,
     "neurology": 2,
-    "nutrition": 28,
-    "policy": 8
+    "nutrition": 30,
+    "policy": 10
   }
 }

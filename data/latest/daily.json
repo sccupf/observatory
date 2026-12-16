@@ -1,6 +1,6 @@
 {
-  "excluded_record_count": 249,
-  "generated_at": "2026-12-14T22:50:32+00:00",
+  "excluded_record_count": 225,
+  "generated_at": "2026-12-16T01:24:12+00:00",
   "guardrails": {
     "classification": "Automated evidence monitoring does not create a final NOVA classification or health judgement.",
     "confidence": "No collapsed overall confidence score is generated.",
@@ -8,24 +8,175 @@
     "screening": "Public snapshots include only INCLUDED records. REVIEW candidates remain private for human corroboration and EXCLUDED candidates remain archived privately for audit."
   },
   "harvest_status": "COMPLETE",
-  "included_record_count": 7,
+  "included_record_count": 8,
   "metadata_conflict_count": 0,
   "mode": "daily",
-  "new_record_count": 2,
-  "period_source_since": "2026-12-11",
+  "new_record_count": 5,
+  "period_source_since": "2026-12-13",
   "project": "UPF26",
-  "record_count": 7,
+  "record_count": 8,
   "records": [
     {
-      "doi": "10.1017/s1368980026104212",
+      "doi": "10.5281/zenodo.25217278",
+      "index_source_count": 1,
+      "is_new": true,
+      "is_retracted": false,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "metadata_status": "single_index",
+      "published_date": "2026-12-15",
+      "query_ids": [
+        "upf_core"
+      ],
+      "record_id": "1476b78b28d2fd813bd82604",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "openalex"
+      ],
+      "title": "Ultra-processed food intake linked to adiposity and distinct oro-gut microbiome signatures in young adults",
+      "triage_tags": [
+        "classification",
+        "exposure"
+      ],
+      "url": "https://doi.org/10.5281/zenodo.25217278"
+    },
+    {
+      "doi": "",
+      "index_source_count": 1,
+      "is_new": true,
+      "is_retracted": false,
+      "journal": "Frontiers in nutrition",
+      "metadata_status": "single_index",
+      "published_date": "2026-12-15",
+      "query_ids": [
+        "nova_food_classification",
+        "nutrition_exposure",
+        "upf_core"
+      ],
+      "record_id": "20d3252896baadeda65e5cd2",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "europe_pmc"
+      ],
+      "title": "Ultra-processed food exposure is associated with taxonomy-inferred SCFA-related gut microbial patterns: an exploratory multi-dataset analysis",
+      "triage_tags": [
+        "classification",
+        "exposure",
+        "methodology",
+        "nutrition"
+      ],
+      "url": "https://europepmc.org/article/MED/PMC13864654"
+    },
+    {
+      "doi": "10.64898/2026.12.14.26370404",
+      "index_source_count": 1,
+      "is_new": true,
+      "is_retracted": false,
+      "journal": "",
+      "metadata_status": "single_index",
+      "published_date": "2026-12-15",
+      "query_ids": [
+        "biomarkers_omics",
+        "formulation_signals",
+        "longitudinal_records",
+        "neurological_outcomes",
+        "upf_core"
+      ],
+      "record_id": "687b5f91c9c59516d60daeb3",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "crossref"
+      ],
+      "title": "Nutrient profiling models and ultra-processed food consumption in relation to childhood obesity risk: a prospective study in the ALSPAC cohort",
+      "triage_tags": [
+        "classification",
+        "exposure",
+        "health_outcomes",
+        "linked_records",
+        "methodology",
+        "nutrition",
+        "policy"
+      ],
+      "url": "https://doi.org/10.64898/2026.12.14.26370404"
+    },
+    {
+      "doi": "10.1016/j.pcad.2026.12.004",
       "index_source_count": 2,
       "is_new": true,
+      "is_retracted": false,
+      "journal": "Progress in cardiovascular diseases",
+      "metadata_status": "multi_index",
+      "published_date": "2026-12-14",
+      "query_ids": [
+        "intervention_trials",
+        "longitudinal_records",
+        "nova_food_classification",
+        "nutrition_exposure",
+        "processing_methods",
+        "upf_core"
+      ],
+      "record_id": "b366b6198cf4964279e84c13",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "europe_pmc",
+        "pubmed"
+      ],
+      "title": "Ultra-processed food intake and cardiovascular mortality in US adults with self-reported heart failure.",
+      "triage_tags": [
+        "classification",
+        "exposure",
+        "health_outcomes",
+        "intervention",
+        "linked_records",
+        "methodology",
+        "nutrition"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43186715/"
+    },
+    {
+      "doi": "10.3390/tph1030024",
+      "index_source_count": 1,
+      "is_new": true,
+      "is_retracted": false,
+      "journal": "Trends in Public Health",
+      "metadata_status": "single_index",
+      "published_date": "2026-12-14",
+      "query_ids": [
+        "nutrition_exposure",
+        "upf_core"
+      ],
+      "record_id": "c389383859f8c8445f5ec6ea",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "openalex"
+      ],
+      "title": "Oral Dysbiosis and the Oral-Systemic Interface: Tobacco, Sugar, and Ultra-Processed Foods as Drivers of Microbial Imbalance, and the Case for Microbiome-Based Ecological Prevention",
+      "triage_tags": [
+        "classification",
+        "nutrition"
+      ],
+      "url": "https://doi.org/10.3390/tph1030024"
+    },
+    {
+      "doi": "10.1017/s1368980026104212",
+      "index_source_count": 3,
+      "is_new": false,
       "is_retracted": false,
       "journal": "Public health nutrition",
       "metadata_status": "multi_index",
       "published_date": "2026-12-14",
       "query_ids": [
         "formulation_signals",
+        "nova_food_classification",
         "nutrition_exposure",
         "policy_guidance",
         "upf_core"
@@ -36,6 +187,7 @@
       "relevance_status": "INCLUDED",
       "source_names": [
         "europe_pmc",
+        "openalex",
         "pubmed"
       ],
       "title": "Identifying ultra-processed foods in policy contexts: Evidence from Chile's Food Labelling Law.",
@@ -51,12 +203,13 @@
     {
       "doi": "10.1017/s1368980026104224",
       "index_source_count": 2,
-      "is_new": true,
+      "is_new": false,
       "is_retracted": false,
       "journal": "Public health nutrition",
       "metadata_status": "multi_index",
       "published_date": "2026-12-14",
       "query_ids": [
+        "intervention_trials",
         "nutrition_exposure",
         "policy_guidance",
         "processing_methods",
@@ -67,17 +220,13 @@
       "relevance_rule": "DIRECT_UPF_TERM",
       "relevance_status": "INCLUDED",
       "source_names": [
-        "europe_pmc",
+        "openalex",
         "pubmed"
       ],
       "title": "Food and nutrition literacy on ultra-processed foods in urban South Africa: insights from adolescent girls and their caregivers: a qualitative study.",
       "triage_tags": [
         "classification",
-        "exposure",
-        "intervention",
-        "methodology",
-        "nutrition",
-        "policy"
+        "nutrition"
       ],
       "url": "https://pubmed.ncbi.nlm.nih.gov/43181459/"
     },
@@ -90,6 +239,7 @@
       "metadata_status": "single_index",
       "published_date": "2026-12-13",
       "query_ids": [
+        "nutrition_exposure",
         "upf_core"
       ],
       "record_id": "43f06fc77f30375d2ce8751f",
@@ -105,167 +255,32 @@
         "policy"
       ],
       "url": "https://doi.org/10.36948/ijfmr.2026.v08i06.94185"
-    },
-    {
-      "doi": "10.1016/j.mce.2026.112973",
-      "index_source_count": 2,
-      "is_new": false,
-      "is_retracted": false,
-      "journal": "Molecular and cellular endocrinology",
-      "metadata_status": "multi_index",
-      "published_date": "2026-12-12",
-      "query_ids": [
-        "biomarkers_omics",
-        "formulation_signals",
-        "intervention_trials",
-        "nutrition_exposure",
-        "policy_guidance",
-        "upf_core"
-      ],
-      "record_id": "e21bb0f17db17916a2db6027",
-      "relevance_gate_version": "1.2.0",
-      "relevance_rule": "DIRECT_UPF_TERM",
-      "relevance_status": "INCLUDED",
-      "source_names": [
-        "europe_pmc",
-        "pubmed"
-      ],
-      "title": "Gut Microbiota as a Potential Mediator of Ultra-Processed Food-Induced Metabolic Dysfunction: A narrative review.",
-      "triage_tags": [
-        "additives",
-        "classification",
-        "exposure",
-        "formulation",
-        "health_outcomes",
-        "intervention",
-        "mechanisms",
-        "nutrition",
-        "policy"
-      ],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43180055/"
-    },
-    {
-      "doi": "10.1016/j.metabol.2026.156881",
-      "index_source_count": 2,
-      "is_new": false,
-      "is_retracted": false,
-      "journal": "Metabolism: clinical and experimental",
-      "metadata_status": "multi_index",
-      "published_date": "2026-12-11",
-      "query_ids": [
-        "biomarkers_omics",
-        "longitudinal_records",
-        "nutrition_exposure",
-        "upf_core"
-      ],
-      "record_id": "040c6b496954fd7c7166e06f",
-      "relevance_gate_version": "1.2.0",
-      "relevance_rule": "DIRECT_UPF_TERM",
-      "relevance_status": "INCLUDED",
-      "source_names": [
-        "europe_pmc",
-        "pubmed"
-      ],
-      "title": "Ultra-processed foods drive distinct metabolic disruption and increase hepatobiliary-pancreatic disease risk.",
-      "triage_tags": [
-        "biomarkers",
-        "classification",
-        "exposure",
-        "health_outcomes",
-        "linked_records",
-        "mechanisms",
-        "methodology",
-        "nutrition"
-      ],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43172543/"
-    },
-    {
-      "doi": "10.1002/14651858.cd016378",
-      "index_source_count": 3,
-      "is_new": false,
-      "is_retracted": false,
-      "journal": "The Cochrane database of systematic reviews",
-      "metadata_status": "multi_index",
-      "published_date": "2026-12-11",
-      "query_ids": [
-        "formulation_signals",
-        "intervention_trials",
-        "nova_food_classification",
-        "nutrition_exposure",
-        "upf_core"
-      ],
-      "record_id": "f1d50a7fea817877d41c41b8",
-      "relevance_gate_version": "1.2.0",
-      "relevance_rule": "DIRECT_UPF_TERM",
-      "relevance_status": "INCLUDED",
-      "source_names": [
-        "europe_pmc",
-        "openalex",
-        "pubmed"
-      ],
-      "title": "Taxation of ultra-processed food for reducing consumption and preventing obesity and related metabolic outcomes in the general population.",
-      "triage_tags": [
-        "classification",
-        "exposure",
-        "health_outcomes",
-        "intervention"
-      ],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43170466/"
-    },
-    {
-      "doi": "10.3389/fnut.2026.1947430",
-      "index_source_count": 1,
-      "is_new": false,
-      "is_retracted": false,
-      "journal": "Frontiers in Nutrition",
-      "metadata_status": "single_index",
-      "published_date": "2026-12-11",
-      "query_ids": [
-        "nova_food_classification",
-        "nutrition_exposure",
-        "upf_core"
-      ],
-      "record_id": "9e1f301167106519cd1dfd55",
-      "relevance_gate_version": "1.2.0",
-      "relevance_rule": "DIRECT_UPF_TERM",
-      "relevance_status": "INCLUDED",
-      "source_names": [
-        "openalex"
-      ],
-      "title": "Association of ultra-processed food consumption with gastrointestinal and depressive symptoms in adults: a cross-sectional study",
-      "triage_tags": [
-        "classification",
-        "exposure",
-        "nutrition"
-      ],
-      "url": "https://doi.org/10.3389/fnut.2026.1947430"
     }
   ],
   "relevance_gate_version": "1.2.0",
   "report_available": false,
   "retraction_flag_count": 0,
-  "retrieved_record_count": 298,
-  "review_record_count": 42,
+  "retrieved_record_count": 279,
+  "review_record_count": 46,
   "schema_version": 3,
   "source_commit": "8b8e2b331fe13dfed1d3d22ab9e5650f046ec53f",
   "source_counts": {
-    "europe_pmc": 5,
-    "openalex": 3,
-    "pubmed": 5
+    "crossref": 1,
+    "europe_pmc": 3,
+    "openalex": 5,
+    "pubmed": 3
   },
   "source_error_count": 0,
   "theme_counts": {
-    "additives": 2,
-    "biomarkers": 1,
-    "classification": 7,
-    "exposure": 5,
-    "formulation": 2,
-    "health_outcomes": 3,
-    "intervention": 3,
-    "linked_records": 1,
-    "mechanisms": 2,
-    "methodology": 2,
-    "nutrition": 5,
-    "policy": 4
+    "additives": 1,
+    "classification": 8,
+    "exposure": 4,
+    "formulation": 1,
+    "health_outcomes": 2,
+    "intervention": 1,
+    "linked_records": 2,
+    "methodology": 3,
+    "nutrition": 6,
+    "policy": 3
   }
 }

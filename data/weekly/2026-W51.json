@@ -1,9 +1,9 @@
 {
   "aggregation": "deduplicated latest-per-day snapshots from ONE relevance gate version; incompatible gate revisions excluded from roll-up but retained for historical audit; immutable run revisions preserved separately",
   "coverage_note": "1 calendar day(s) have no daily snapshot.",
-  "excluded_record_count": 1283,
-  "expected_calendar_days": 6,
-  "generated_at": "2026-12-19T10:51:41+00:00",
+  "excluded_record_count": 1542,
+  "expected_calendar_days": 7,
+  "generated_at": "2026-12-20T10:56:49+00:00",
   "guardrails": {
     "classification": "Automated evidence monitoring does not create a final NOVA classification or health judgement.",
     "confidence": "No collapsed overall confidence score is generated.",
@@ -18,7 +18,7 @@
     "2026-12-15"
   ],
   "mode": "weekly",
-  "new_record_count": 3,
+  "new_record_count": 0,
   "omitted_gate_versions": [],
   "omitted_incompatible_gate_days": 0,
   "period_source_since": "2026-12-11",
@@ -675,12 +675,17 @@
     {
       "doi": "10.3389/fmed.2026.2014325",
       "index_source_count": 1,
-      "is_new": true,
+      "is_new": false,
       "is_retracted": false,
       "journal": "Frontiers in Medicine",
       "metadata_status": "single_index",
       "published_date": "2026-12-18",
       "query_ids": [
+        "formulation_signals",
+        "intervention_trials",
+        "nova_food_classification",
+        "nutrition_exposure",
+        "processing_methods",
         "upf_core"
       ],
       "record_id": "6ed5075e5574a839ef411e86",
@@ -699,7 +704,7 @@
     {
       "doi": "10.1016/j.ajcnut.2026.101679",
       "index_source_count": 1,
-      "is_new": true,
+      "is_new": false,
       "is_retracted": false,
       "journal": "The American journal of clinical nutrition",
       "metadata_status": "single_index",
@@ -728,7 +733,7 @@
     {
       "doi": "10.1016/j.psycom.2026.100316",
       "index_source_count": 1,
-      "is_new": true,
+      "is_new": false,
       "is_retracted": false,
       "journal": "Psychiatry Research Communications",
       "metadata_status": "single_index",
@@ -758,9 +763,9 @@
   "relevance_gate_version": "1.2.0",
   "report_available": false,
   "retraction_flag_count": 0,
-  "retrieved_record_count": 1561,
-  "review_record_count": 225,
-  "rollup_days": 5,
+  "retrieved_record_count": 1873,
+  "review_record_count": 272,
+  "rollup_days": 6,
   "schema_version": 3,
   "source_commit": "8b8e2b331fe13dfed1d3d22ab9e5650f046ec53f",
   "source_counts": {

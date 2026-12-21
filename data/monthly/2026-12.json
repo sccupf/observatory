@@ -1,9 +1,9 @@
 {
   "aggregation": "deduplicated latest-per-day snapshots from ONE relevance gate version; incompatible gate revisions excluded from roll-up but retained for historical audit; immutable run revisions preserved separately",
   "coverage_note": "2 calendar day(s) have no daily snapshot. 2 source error(s) recorded.",
-  "excluded_record_count": 4505,
-  "expected_calendar_days": 20,
-  "generated_at": "2026-12-20T10:56:49+00:00",
+  "excluded_record_count": 4769,
+  "expected_calendar_days": 21,
+  "generated_at": "2026-12-21T13:10:24+00:00",
   "guardrails": {
     "classification": "Automated evidence monitoring does not create a final NOVA classification or health judgement.",
     "confidence": "No collapsed overall confidence score is generated.",
@@ -2277,9 +2277,9 @@
   "relevance_gate_version": "1.2.0",
   "report_available": false,
   "retraction_flag_count": 0,
-  "retrieved_record_count": 5512,
-  "review_record_count": 804,
-  "rollup_days": 18,
+  "retrieved_record_count": 5826,
+  "review_record_count": 852,
+  "rollup_days": 19,
   "schema_version": 3,
   "source_commit": "8b8e2b331fe13dfed1d3d22ab9e5650f046ec53f",
   "source_counts": {

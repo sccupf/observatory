@@ -1,0 +1,95 @@
+{
+  "excluded_record_count": 264,
+  "generated_at": "2026-12-21T13:10:24+00:00",
+  "guardrails": {
+    "classification": "Automated evidence monitoring does not create a final NOVA classification or health judgement.",
+    "confidence": "No collapsed overall confidence score is generated.",
+    "metadata_corroboration": "Index agreement is metadata corroboration, not independent scientific corroboration.",
+    "screening": "Public snapshots include only INCLUDED records. REVIEW candidates remain private for human corroboration and EXCLUDED candidates remain archived privately for audit."
+  },
+  "harvest_status": "COMPLETE",
+  "included_record_count": 2,
+  "metadata_conflict_count": 0,
+  "mode": "daily",
+  "new_record_count": 0,
+  "period_source_since": "2026-12-18",
+  "project": "UPF26",
+  "record_count": 2,
+  "records": [
+    {
+      "doi": "10.3389/fmed.2026.2014325",
+      "index_source_count": 1,
+      "is_new": false,
+      "is_retracted": false,
+      "journal": "Frontiers in Medicine",
+      "metadata_status": "single_index",
+      "published_date": "2026-12-18",
+      "query_ids": [
+        "formulation_signals",
+        "intervention_trials",
+        "nova_food_classification",
+        "nutrition_exposure",
+        "processing_methods",
+        "upf_core"
+      ],
+      "record_id": "6ed5075e5574a839ef411e86",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "openalex"
+      ],
+      "title": "Ultra-processed foods in preeclampsia: a hypothesis centered on rapid gastric emptying",
+      "triage_tags": [
+        "classification"
+      ],
+      "url": "https://doi.org/10.3389/fmed.2026.2014325"
+    },
+    {
+      "doi": "10.1016/j.ajcnut.2026.101679",
+      "index_source_count": 1,
+      "is_new": false,
+      "is_retracted": false,
+      "journal": "The American journal of clinical nutrition",
+      "metadata_status": "single_index",
+      "published_date": "2026-12-18",
+      "query_ids": [
+        "nova_food_classification",
+        "nutrition_exposure",
+        "processing_methods",
+        "upf_core"
+      ],
+      "record_id": "29e60100bffa7813fc7b48b7",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "pubmed"
+      ],
+      "title": "UPFinder-beta, a large language model to automatically classify food processing levels and identify ultra-processed foods in NHANES according to the Nova framework: a cross-sectional validation study.",
+      "triage_tags": [
+        "classification",
+        "methodology",
+        "nutrition"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211733/"
+    }
+  ],
+  "relevance_gate_version": "1.2.0",
+  "report_available": false,
+  "retraction_flag_count": 0,
+  "retrieved_record_count": 314,
+  "review_record_count": 48,
+  "schema_version": 3,
+  "source_commit": "8b8e2b331fe13dfed1d3d22ab9e5650f046ec53f",
+  "source_counts": {
+    "openalex": 1,
+    "pubmed": 1
+  },
+  "source_error_count": 0,
+  "theme_counts": {
+    "classification": 2,
+    "methodology": 1,
+    "nutrition": 1
+  }
+}

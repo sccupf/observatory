@@ -1,9 +1,9 @@
 {
   "aggregation": "deduplicated latest-per-day snapshots from ONE relevance gate version; incompatible gate revisions excluded from roll-up but retained for historical audit; immutable run revisions preserved separately",
   "coverage_note": "2 calendar day(s) have no daily snapshot. 2 source error(s) recorded.",
-  "excluded_record_count": 4769,
-  "expected_calendar_days": 21,
-  "generated_at": "2026-12-21T13:10:24+00:00",
+  "excluded_record_count": 4962,
+  "expected_calendar_days": 22,
+  "generated_at": "2026-12-22T12:47:40+00:00",
   "guardrails": {
     "classification": "Automated evidence monitoring does not create a final NOVA classification or health judgement.",
     "confidence": "No collapsed overall confidence score is generated.",
@@ -11,7 +11,7 @@
     "screening": "Public snapshots include only INCLUDED records. REVIEW candidates remain private for human corroboration and EXCLUDED candidates remain archived privately for audit."
   },
   "harvest_status": "PARTIAL",
-  "included_record_count": 79,
+  "included_record_count": 83,
   "metadata_conflict_count": 0,
   "missing_daily_snapshot_count": 2,
   "missing_daily_snapshot_dates": [
@@ -19,12 +19,12 @@
     "2026-12-15"
   ],
   "mode": "monthly",
-  "new_record_count": 8,
+  "new_record_count": 12,
   "omitted_gate_versions": [],
   "omitted_incompatible_gate_days": 0,
   "period_source_since": "2026-11-28",
   "project": "UPF26",
-  "record_count": 79,
+  "record_count": 83,
   "records": [
     {
       "doi": "10.1073/pnas.2640180123",
@@ -919,12 +919,12 @@
     },
     {
       "doi": "10.1161/circulationaha.126.084602",
-      "index_source_count": 2,
+      "index_source_count": 1,
       "is_new": false,
       "is_retracted": false,
       "journal": "Circulation",
-      "metadata_status": "multi_index",
-      "published_date": "2026-12-08",
+      "metadata_status": "single_index",
+      "published_date": "2026-12-22",
       "query_ids": [
         "policy_guidance",
         "upf_core"
@@ -934,7 +934,6 @@
       "relevance_rule": "DIRECT_UPF_TERM",
       "relevance_status": "INCLUDED",
       "source_names": [
-        "europe_pmc",
         "pubmed"
       ],
       "title": "Patient Corner for \"Guidance for Addressing Ultraprocessed Foods in Public Policy\".",
@@ -951,7 +950,7 @@
       "is_retracted": false,
       "journal": "Circulation",
       "metadata_status": "single_index",
-      "published_date": "2026-12-08",
+      "published_date": "2026-12-22",
       "query_ids": [
         "policy_guidance",
         "upf_core"
@@ -2272,35 +2271,147 @@
         "exposure"
       ],
       "url": "https://doi.org/10.1016/j.psycom.2026.100316"
+    },
+    {
+      "doi": "10.1017/s0029665126106971",
+      "index_source_count": 2,
+      "is_new": true,
+      "is_retracted": false,
+      "journal": "The Proceedings of the Nutrition Society",
+      "metadata_status": "multi_index",
+      "published_date": "2026-12-22",
+      "query_ids": [
+        "longitudinal_records",
+        "nova_food_classification",
+        "nutrition_exposure",
+        "processing_methods",
+        "upf_core"
+      ],
+      "record_id": "85bd2ce54ce88b712d7e5ed1",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "crossref",
+        "pubmed"
+      ],
+      "title": "Beyond Ultra-processed Foods: Next Steps in Refining NOVA with a Consumer-focused Approach.",
+      "triage_tags": [
+        "classification",
+        "exposure",
+        "intervention",
+        "mechanisms",
+        "methodology",
+        "nutrition"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43223907/"
+    },
+    {
+      "doi": "10.5281/zenodo.25492904",
+      "index_source_count": 1,
+      "is_new": true,
+      "is_retracted": false,
+      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+      "metadata_status": "single_index",
+      "published_date": "2026-12-21",
+      "query_ids": [
+        "upf_core"
+      ],
+      "record_id": "092a41484271c239983ae3c5",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "openalex"
+      ],
+      "title": "So, what it is an ultra-processed food?",
+      "triage_tags": [
+        "classification"
+      ],
+      "url": "https://doi.org/10.5281/zenodo.25492904"
+    },
+    {
+      "doi": "10.21203/rs.3.rs-12060753/v1",
+      "index_source_count": 1,
+      "is_new": true,
+      "is_retracted": false,
+      "journal": "Research Square",
+      "metadata_status": "single_index",
+      "published_date": "2026-12-21",
+      "query_ids": [
+        "upf_core"
+      ],
+      "record_id": "fedaa5d3acf96392518515dd",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "openalex"
+      ],
+      "title": "Purchases of ultra-processed foods in England show social patterning only among products high in fat, salt and sugar",
+      "triage_tags": [
+        "classification",
+        "nutrition"
+      ],
+      "url": "https://doi.org/10.21203/rs.3.rs-12060753/v1"
+    },
+    {
+      "doi": "10.3390/nu18244297",
+      "index_source_count": 1,
+      "is_new": true,
+      "is_retracted": false,
+      "journal": "Nutrients",
+      "metadata_status": "single_index",
+      "published_date": "2026-12-19",
+      "query_ids": [
+        "nova_food_classification",
+        "upf_core"
+      ],
+      "record_id": "3cc3e3590941e625f19c081a",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "openalex"
+      ],
+      "title": "Ultra-Processed Food Consumption in Italian Middle- and High-School Students and Its Change After a School-Based Educational Intervention: A Pre–Post Study Within the European DUSE Project",
+      "triage_tags": [
+        "classification",
+        "exposure",
+        "intervention",
+        "nutrition"
+      ],
+      "url": "https://doi.org/10.3390/nu18244297"
     }
   ],
   "relevance_gate_version": "1.2.0",
   "report_available": false,
   "retraction_flag_count": 0,
-  "retrieved_record_count": 5826,
-  "review_record_count": 852,
-  "rollup_days": 19,
+  "retrieved_record_count": 6073,
+  "review_record_count": 900,
+  "rollup_days": 20,
   "schema_version": 3,
   "source_commit": "8b8e2b331fe13dfed1d3d22ab9e5650f046ec53f",
   "source_counts": {
-    "europe_pmc": 22,
-    "openalex": 54,
-    "pubmed": 31
+    "crossref": 1,
+    "europe_pmc": 21,
+    "openalex": 57,
+    "pubmed": 32
   },
   "source_error_count": 2,
   "theme_counts": {
     "additives": 4,
     "biomarkers": 5,
-    "classification": 78,
-    "exposure": 41,
+    "classification": 82,
+    "exposure": 43,
     "formulation": 4,
     "health_outcomes": 29,
-    "intervention": 7,
+    "intervention": 9,
     "linked_records": 10,
-    "mechanisms": 8,
-    "methodology": 12,
+    "mechanisms": 9,
+    "methodology": 13,
     "neurology": 2,
-    "nutrition": 40,
+    "nutrition": 43,
     "policy": 11
   }
 }

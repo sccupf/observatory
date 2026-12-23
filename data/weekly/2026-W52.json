@@ -1,9 +1,9 @@
 {
   "aggregation": "deduplicated latest-per-day snapshots from ONE relevance gate version; incompatible gate revisions excluded from roll-up but retained for historical audit; immutable run revisions preserved separately",
   "coverage_note": "All calendar days to date have compatible screened snapshots without source errors.",
-  "excluded_record_count": 457,
-  "expected_calendar_days": 2,
-  "generated_at": "2026-12-22T12:47:40+00:00",
+  "excluded_record_count": 664,
+  "expected_calendar_days": 3,
+  "generated_at": "2026-12-23T12:25:43+00:00",
   "guardrails": {
     "classification": "Automated evidence monitoring does not create a final NOVA classification or health judgement.",
     "confidence": "No collapsed overall confidence score is generated.",
@@ -11,17 +11,17 @@
     "screening": "Public snapshots include only INCLUDED records. REVIEW candidates remain private for human corroboration and EXCLUDED candidates remain archived privately for audit."
   },
   "harvest_status": "COMPLETE",
-  "included_record_count": 8,
+  "included_record_count": 12,
   "metadata_conflict_count": 0,
   "missing_daily_snapshot_count": 0,
   "missing_daily_snapshot_dates": [],
   "mode": "weekly",
-  "new_record_count": 4,
+  "new_record_count": 5,
   "omitted_gate_versions": [],
   "omitted_incompatible_gate_days": 0,
   "period_source_since": "2026-12-18",
   "project": "UPF26",
-  "record_count": 8,
+  "record_count": 12,
   "records": [
     {
       "doi": "10.3389/fmed.2026.2014325",
@@ -135,14 +135,13 @@
     },
     {
       "doi": "10.1017/s0029665126106971",
-      "index_source_count": 2,
-      "is_new": true,
+      "index_source_count": 3,
+      "is_new": false,
       "is_retracted": false,
       "journal": "The Proceedings of the Nutrition Society",
       "metadata_status": "multi_index",
       "published_date": "2026-12-22",
       "query_ids": [
-        "longitudinal_records",
         "nova_food_classification",
         "nutrition_exposure",
         "processing_methods",
@@ -153,7 +152,8 @@
       "relevance_rule": "DIRECT_UPF_TERM",
       "relevance_status": "INCLUDED",
       "source_names": [
-        "crossref",
+        "europe_pmc",
+        "openalex",
         "pubmed"
       ],
       "title": "Beyond Ultra-processed Foods: Next Steps in Refining NOVA with a Consumer-focused Approach.",
@@ -170,12 +170,13 @@
     {
       "doi": "10.5281/zenodo.25492904",
       "index_source_count": 1,
-      "is_new": true,
+      "is_new": false,
       "is_retracted": false,
       "journal": "Zenodo (CERN European Organization for Nuclear Research)",
       "metadata_status": "single_index",
       "published_date": "2026-12-21",
       "query_ids": [
+        "formulation_signals",
         "upf_core"
       ],
       "record_id": "092a41484271c239983ae3c5",
@@ -194,12 +195,15 @@
     {
       "doi": "10.21203/rs.3.rs-12060753/v1",
       "index_source_count": 1,
-      "is_new": true,
+      "is_new": false,
       "is_retracted": false,
       "journal": "Research Square",
       "metadata_status": "single_index",
       "published_date": "2026-12-21",
       "query_ids": [
+        "nova_food_classification",
+        "nutrition_exposure",
+        "policy_guidance",
         "upf_core"
       ],
       "record_id": "fedaa5d3acf96392518515dd",
@@ -243,29 +247,150 @@
         "nutrition"
       ],
       "url": "https://doi.org/10.3390/nu18244297"
+    },
+    {
+      "doi": "10.21203/rs.3.rs-12188256/v1",
+      "index_source_count": 1,
+      "is_new": true,
+      "is_retracted": false,
+      "journal": "",
+      "metadata_status": "single_index",
+      "published_date": "2026-12-23",
+      "query_ids": [
+        "longitudinal_records"
+      ],
+      "record_id": "a9291fdb8ba86a7119b04f4b",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "crossref"
+      ],
+      "title": "Ultra-processed food intake linked to adiposity and distinct oro-gut microbiome signatures in young adults",
+      "triage_tags": [
+        "classification",
+        "exposure",
+        "intervention",
+        "linked_records",
+        "nutrition"
+      ],
+      "url": "https://doi.org/10.21203/rs.3.rs-12188256/v1"
+    },
+    {
+      "doi": "10.3892/br.2026.2235",
+      "index_source_count": 1,
+      "is_new": true,
+      "is_retracted": false,
+      "journal": "Biomedical Reports",
+      "metadata_status": "single_index",
+      "published_date": "2026-12-23",
+      "query_ids": [
+        "longitudinal_records"
+      ],
+      "record_id": "1f9ed50b2ab95bf0fe51d033",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "crossref"
+      ],
+      "title": "Systems biology analysis of genes associated with differentially methylated regions related to ultra‑processed food intake",
+      "triage_tags": [
+        "exposure"
+      ],
+      "url": "https://doi.org/10.3892/br.2026.2235"
+    },
+    {
+      "doi": "10.1093/nutrit/nuag189",
+      "index_source_count": 3,
+      "is_new": true,
+      "is_retracted": false,
+      "journal": "Nutrition reviews",
+      "metadata_status": "multi_index",
+      "published_date": "2026-12-22",
+      "query_ids": [
+        "biomarkers_omics",
+        "nova_food_classification",
+        "nutrition_exposure",
+        "processing_methods",
+        "upf_core"
+      ],
+      "record_id": "64c9c0707fcdd7ce81d0815f",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "europe_pmc",
+        "openalex",
+        "pubmed"
+      ],
+      "title": "Ultraprocessed Food Consumption and Inflammation: A Systematic Review and a Dose-Response Meta-Analysis of Observational Studies.",
+      "triage_tags": [
+        "biomarkers",
+        "classification",
+        "exposure",
+        "health_outcomes",
+        "mechanisms",
+        "methodology",
+        "nutrition"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43227077/"
+    },
+    {
+      "doi": "10.1016/j.appet.2026.108864",
+      "index_source_count": 2,
+      "is_new": true,
+      "is_retracted": false,
+      "journal": "Appetite",
+      "metadata_status": "multi_index",
+      "published_date": "2026-12-22",
+      "query_ids": [
+        "nova_food_classification",
+        "nutrition_exposure",
+        "upf_core"
+      ],
+      "record_id": "a7a95f1c49f6221118c3eab6",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "europe_pmc",
+        "pubmed"
+      ],
+      "title": "Hyper-Palatability Does Not Fully Explain Associations Between Ultra-Processed Food Intake and Adiposity in U.S. Adults.",
+      "triage_tags": [
+        "classification",
+        "exposure",
+        "nutrition"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43228324/"
     }
   ],
   "relevance_gate_version": "1.2.0",
   "report_available": false,
   "retraction_flag_count": 0,
-  "retrieved_record_count": 561,
-  "review_record_count": 96,
-  "rollup_days": 2,
+  "retrieved_record_count": 826,
+  "review_record_count": 145,
+  "rollup_days": 3,
   "schema_version": 3,
   "source_commit": "8b8e2b331fe13dfed1d3d22ab9e5650f046ec53f",
   "source_counts": {
-    "crossref": 1,
-    "openalex": 4,
-    "pubmed": 4
+    "crossref": 2,
+    "europe_pmc": 3,
+    "openalex": 6,
+    "pubmed": 6
   },
   "source_error_count": 0,
   "theme_counts": {
-    "classification": 8,
-    "exposure": 2,
-    "intervention": 2,
-    "mechanisms": 1,
-    "methodology": 2,
-    "nutrition": 4,
+    "biomarkers": 1,
+    "classification": 11,
+    "exposure": 6,
+    "health_outcomes": 1,
+    "intervention": 3,
+    "linked_records": 1,
+    "mechanisms": 2,
+    "methodology": 3,
+    "nutrition": 7,
     "policy": 2
   }
 }

@@ -1,6 +1,6 @@
 {
-  "excluded_record_count": 275,
-  "generated_at": "2026-12-24T12:34:12+00:00",
+  "excluded_record_count": 206,
+  "generated_at": "2026-12-25T12:19:57+00:00",
   "guardrails": {
     "classification": "Automated evidence monitoring does not create a final NOVA classification or health judgement.",
     "confidence": "No collapsed overall confidence score is generated.",
@@ -8,14 +8,39 @@
     "screening": "Public snapshots include only INCLUDED records. REVIEW candidates remain private for human corroboration and EXCLUDED candidates remain archived privately for audit."
   },
   "harvest_status": "COMPLETE",
-  "included_record_count": 11,
-  "metadata_conflict_count": 0,
+  "included_record_count": 10,
+  "metadata_conflict_count": 1,
   "mode": "daily",
-  "new_record_count": 2,
-  "period_source_since": "2026-12-21",
+  "new_record_count": 1,
+  "period_source_since": "2026-12-22",
   "project": "UPF26",
-  "record_count": 11,
+  "record_count": 10,
   "records": [
+    {
+      "doi": "10.46413/boneyusbad.1830447",
+      "index_source_count": 1,
+      "is_new": true,
+      "is_retracted": false,
+      "journal": "Bandırma Onyedi Eylül Üniversitesi Sağlık Bilimleri ve Araştırmaları Dergisi",
+      "metadata_status": "single_index",
+      "published_date": "2026-12-24",
+      "query_ids": [
+        "upf_core"
+      ],
+      "record_id": "60387ff6f14f729a32a0d829",
+      "relevance_gate_version": "1.2.0",
+      "relevance_rule": "DIRECT_UPF_TERM",
+      "relevance_status": "INCLUDED",
+      "source_names": [
+        "openalex"
+      ],
+      "title": "Turkish Validity and Reliability Study of the Measurement Scale of the Acceptance of Ultra-Processed Food Products",
+      "triage_tags": [
+        "classification",
+        "methodology"
+      ],
+      "url": "https://doi.org/10.46413/boneyusbad.1830447"
+    },
     {
       "doi": "10.21203/rs.3.rs-12188256/v1",
       "index_source_count": 2,
@@ -52,7 +77,7 @@
     {
       "doi": "10.1017/s1368980026104327",
       "index_source_count": 1,
-      "is_new": true,
+      "is_new": false,
       "is_retracted": false,
       "journal": "Public Health Nutrition",
       "metadata_status": "single_index",
@@ -82,7 +107,7 @@
     {
       "doi": "10.1016/j.jneb.2026.11.007",
       "index_source_count": 2,
-      "is_new": true,
+      "is_new": false,
       "is_retracted": false,
       "journal": "Journal of nutrition education and behavior",
       "metadata_status": "multi_index",
@@ -201,13 +226,14 @@
     },
     {
       "doi": "10.1016/j.appet.2026.108864",
-      "index_source_count": 2,
+      "index_source_count": 3,
       "is_new": false,
       "is_retracted": false,
       "journal": "Appetite",
-      "metadata_status": "multi_index",
+      "metadata_status": "metadata_conflict",
       "published_date": "2026-12-22",
       "query_ids": [
+        "intervention_trials",
         "nova_food_classification",
         "nutrition_exposure",
         "upf_core"
@@ -218,9 +244,10 @@
       "relevance_status": "INCLUDED",
       "source_names": [
         "europe_pmc",
+        "openalex",
         "pubmed"
       ],
-      "title": "Hyper-Palatability Does Not Fully Explain Associations Between Ultra-Processed Food Intake and Adiposity in U.S. Adults.",
+      "title": "Hyper-palatability does not fully explain associations between ultra-processed food intake and adiposity in U.S. adults.",
       "triage_tags": [
         "classification",
         "exposure",
@@ -256,7 +283,7 @@
     },
     {
       "doi": "10.1017/s0029665126106971",
-      "index_source_count": 3,
+      "index_source_count": 2,
       "is_new": false,
       "is_retracted": false,
       "journal": "The Proceedings of the Nutrition Society",
@@ -274,7 +301,6 @@
       "relevance_status": "INCLUDED",
       "source_names": [
         "europe_pmc",
-        "openalex",
         "pubmed"
       ],
       "title": "Beyond Ultra-processed Foods: Next Steps in Refining NOVA with a Consumer-focused Approach.",
@@ -287,82 +313,31 @@
         "nutrition"
       ],
       "url": "https://pubmed.ncbi.nlm.nih.gov/43223907/"
-    },
-    {
-      "doi": "10.5281/zenodo.25492904",
-      "index_source_count": 1,
-      "is_new": false,
-      "is_retracted": false,
-      "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-      "metadata_status": "single_index",
-      "published_date": "2026-12-21",
-      "query_ids": [
-        "formulation_signals"
-      ],
-      "record_id": "092a41484271c239983ae3c5",
-      "relevance_gate_version": "1.2.0",
-      "relevance_rule": "DIRECT_UPF_TERM",
-      "relevance_status": "INCLUDED",
-      "source_names": [
-        "openalex"
-      ],
-      "title": "So, what it is an ultra-processed food?",
-      "triage_tags": [
-        "classification"
-      ],
-      "url": "https://doi.org/10.5281/zenodo.25492904"
-    },
-    {
-      "doi": "10.21203/rs.3.rs-12060753/v1",
-      "index_source_count": 1,
-      "is_new": false,
-      "is_retracted": false,
-      "journal": "Research Square",
-      "metadata_status": "single_index",
-      "published_date": "2026-12-21",
-      "query_ids": [
-        "nova_food_classification",
-        "nutrition_exposure",
-        "policy_guidance"
-      ],
-      "record_id": "fedaa5d3acf96392518515dd",
-      "relevance_gate_version": "1.2.0",
-      "relevance_rule": "DIRECT_UPF_TERM",
-      "relevance_status": "INCLUDED",
-      "source_names": [
-        "openalex"
-      ],
-      "title": "Purchases of ultra-processed foods in England show social patterning only among products high in fat, salt and sugar",
-      "triage_tags": [
-        "classification",
-        "nutrition"
-      ],
-      "url": "https://doi.org/10.21203/rs.3.rs-12060753/v1"
     }
   ],
   "relevance_gate_version": "1.2.0",
   "report_available": false,
   "retraction_flag_count": 0,
-  "retrieved_record_count": 334,
-  "review_record_count": 48,
+  "retrieved_record_count": 261,
+  "review_record_count": 45,
   "schema_version": 3,
   "source_commit": "0589b75f8175506104f4d017a75352976a5af7a9",
   "source_counts": {
     "europe_pmc": 5,
-    "openalex": 7,
+    "openalex": 6,
     "pubmed": 6
   },
   "source_error_count": 0,
   "theme_counts": {
     "biomarkers": 1,
-    "classification": 10,
+    "classification": 9,
     "exposure": 7,
     "health_outcomes": 2,
     "intervention": 2,
     "linked_records": 3,
     "mechanisms": 2,
-    "methodology": 3,
-    "nutrition": 7,
+    "methodology": 4,
+    "nutrition": 6,
     "policy": 2
   }
 }
